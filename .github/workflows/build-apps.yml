@@ -4,7 +4,7 @@
 # Secrets (Settings > Secrets and variables > Actions):
 #   APPS_TOKEN                 fine-grained token, read-only Contents on zastechdev/zastech-apps
 #   CLOUDFLARE_API_TOKEN       "Cloudflare Pages: Edit"
-#   ANDROID_KEYSTORE_B64       upload keystore (PKCS12), base64
+#   ANDROID_KEYSTORE_B64       optional: upload keystore (PKCS12), base64; Android is skipped without it
 #   ANDROID_KEYSTORE_PASSWORD  its password (alias "upload")
 name: build-apps
 on:
@@ -36,18 +36,28 @@ jobs:
 
   android:
     runs-on: ubuntu-latest
+    env:
+      HAS_KEY: ${{ secrets.ANDROID_KEYSTORE_B64 != '' }}
     steps:
-      - uses: actions/checkout@v4
+      - if: env.HAS_KEY != 'true'
+        run: echo "No Android key yet; skipping Android builds."
+
+      - if: env.HAS_KEY == 'true'
+        uses: actions/checkout@v4
         with: { repository: zastechdev/zastech-apps, ref: "${{ inputs.ref }}", token: "${{ secrets.APPS_TOKEN }}", persist-credentials: false }
-      - uses: actions/setup-java@v4
+      - if: env.HAS_KEY == 'true'
+        uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: "17" }
-      - uses: subosito/flutter-action@v2
+      - if: env.HAS_KEY == 'true'
+        uses: subosito/flutter-action@v2
         with: { flutter-version: "${{ env.FLUTTER_VERSION }}", channel: stable, cache: true }
-      - env:
+      - if: env.HAS_KEY == 'true'
+        env:
           ANDROID_KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: tool/ci/android.sh "${{ inputs.range }}"
-      - uses: actions/upload-artifact@v4
+      - if: env.HAS_KEY == 'true'
+        uses: actions/upload-artifact@v4
         with: { name: android, path: site/downloads, retention-days: 1 }
 
   windows:
@@ -80,6 +90,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { name: web, path: site }
       - uses: actions/download-artifact@v4
+        continue-on-error: true
         with: { name: android, path: site/downloads }
       - uses: actions/download-artifact@v4
         with: { name: windows, path: site }
