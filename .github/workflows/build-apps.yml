@@ -1,0 +1,98 @@
+# Builds the zastech apps from the private zastech-apps repo and publishes them to
+# app.zastech.dev (Cloudflare Pages "zastech-app"). Started by hand only.
+# The source is checked out at run time and is never stored or uploaded here.
+# Secrets (Settings > Secrets and variables > Actions):
+#   APPS_TOKEN                 fine-grained token, read-only Contents on zastechdev/zastech-apps
+#   CLOUDFLARE_API_TOKEN       "Cloudflare Pages: Edit"
+#   ANDROID_KEYSTORE_B64       upload keystore (PKCS12), base64
+#   ANDROID_KEYSTORE_PASSWORD  its password (alias "upload")
+name: build-apps
+on:
+  workflow_dispatch:
+    inputs:
+      range:
+        description: Android and Windows builds for these lines of tool/ci/apps.tsv
+        default: "19-24"
+      ref:
+        description: Branch of zastech-apps
+        default: payout-audit-v1
+permissions:
+  contents: read
+concurrency: { group: build-apps, cancel-in-progress: false }
+env:
+  FLUTTER_VERSION: "3.50.0"
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { repository: zastechdev/zastech-apps, ref: "${{ inputs.ref }}", token: "${{ secrets.APPS_TOKEN }}", persist-credentials: false }
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: "${{ env.FLUTTER_VERSION }}", channel: stable, cache: true }
+      - run: tool/ci/web.sh > /dev/null
+      - uses: actions/upload-artifact@v4
+        with: { name: web, path: site, retention-days: 1 }
+
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { repository: zastechdev/zastech-apps, ref: "${{ inputs.ref }}", token: "${{ secrets.APPS_TOKEN }}", persist-credentials: false }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: "${{ env.FLUTTER_VERSION }}", channel: stable, cache: true }
+      - env:
+          ANDROID_KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: tool/ci/android.sh "${{ inputs.range }}"
+      - uses: actions/upload-artifact@v4
+        with: { name: android, path: site/downloads, retention-days: 1 }
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - run: git config --global core.longpaths true
+      - uses: actions/checkout@v4
+        with: { repository: zastechdev/zastech-apps, ref: "${{ inputs.ref }}", token: "${{ secrets.APPS_TOKEN }}", persist-credentials: false }
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: "${{ env.FLUTTER_VERSION }}", channel: stable, cache: true }
+      - run: choco install innosetup -y --no-progress
+      - shell: powershell
+        run: ./tool/ci/windows.ps1 -Range ${{ inputs.range }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          retention-days: 1
+          path: |
+            site/downloads
+            site/store
+
+  deploy:
+    needs: [web, android, windows]
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_ACCOUNT_ID: c92b0abea35405fbf0eedee3ab3c21b0
+    steps:
+      - uses: actions/checkout@v4
+        with: { repository: zastechdev/zastech-apps, ref: "${{ inputs.ref }}", token: "${{ secrets.APPS_TOKEN }}", persist-credentials: false }
+      - uses: actions/download-artifact@v4
+        with: { name: web, path: site }
+      - uses: actions/download-artifact@v4
+        with: { name: android, path: site/downloads }
+      - uses: actions/download-artifact@v4
+        with: { name: windows, path: site }
+      - uses: geekyeggo/delete-artifact@v5
+        with: { name: "*", failOnError: false }
+      - run: tool/ci/carry_over.sh
+      - run: |
+          cp tool/ci/site_redirects site/_redirects
+          mkdir -p site/store && cp tool/ci/msix/screens/*.jpg site/store/
+          cp tool/ci/site_headers site/_headers
+          big=$(find site -type f -size +25M); if [ -n "$big" ]; then ls -la $big; exit 1; fi
+          (cd site/downloads && sha256sum * > SHA256SUMS.txt)
+          echo "files: $(find site -type f | wc -l)"
+      - env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx -y wrangler@4 pages deploy site --project-name zastech-app --branch main --commit-dirty=true
