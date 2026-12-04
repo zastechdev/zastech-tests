@@ -71,6 +71,13 @@ jobs:
       - uses: subosito/flutter-action@v2
         with: { flutter-version: "${{ env.FLUTTER_VERSION }}", channel: stable, cache: true }
       - run: choco install innosetup -y --no-progress
+      # Tesseract DLLs for the OCR tools (Expense Report Builder, Receipt Extractor), built once by vcpkg and cached.
+      - uses: actions/cache@v4
+        id: ocr
+        with: { path: packages/zastech_ocr/windows/bin, key: ocr-dlls-tesseract5-x64-v1 }
+      - if: steps.ocr.outputs.cache-hit != 'true'
+        shell: powershell
+        run: ./tool/fetch_ocr_native.ps1
       - shell: powershell
         run: ./tool/ci/windows.ps1 -Range ${{ inputs.range }}
       - uses: actions/upload-artifact@v4
