@@ -70,3 +70,49 @@
   window.ZD = ZD;
   return 'drive ready';
 })();
+// Phase 2 (after the MSIX exists): package, 17-language text, screenshots, submission options. Never submits.
+// Queue: localStorage.zq2 = [{pid, sid, slug, name, kind, shots}], state: localStorage.zs2 = {i, stage}.
+(function () {
+  const W = (ms) => new Promise((r) => setTimeout(r, ms));
+  const get = (k, d) => JSON.parse(localStorage.getItem(k) || JSON.stringify(d));
+  const put = (k, v) => localStorage.setItem(k, JSON.stringify(v));
+  const go = (u) => setTimeout(() => { location.href = u; }, 300);
+  const main = () => (document.querySelector('main') || document.body).innerText;
+  const saveBtn = () => [...document.querySelectorAll('button,input[type=submit],input[type=button],he-button')].find((e) => e.offsetParent && (e.value || e.innerText || e.textContent || '').trim() === 'Save');
+  const ZE = {};
+  ZE.init = (q) => { put('zq2', q); put('zs2', { i: 0, stage: 'pkg' }); return 'queued ' + q.length; };
+  ZE.step = async () => {
+    const q = get('zq2', []), s = get('zs2', {}); const a = q[s.i]; if (!a) return 'all done';
+    const sub = '/en-us/dashboard/products/' + a.pid + '/submissions/' + a.sid;
+    const ov = '/en-us/dashboard/products/' + a.pid + '/overview';
+    const page = { pkg: sub + '/packages', text: ov, wait: ov, shots: sub + '/listings?languageid=4', copy: ov, opts: sub + '/options', check: ov }[s.stage];
+    if (location.pathname + location.search !== page) { go(page); return 'going to ' + s.stage + ' of ' + a.slug; }
+    await W(6000);
+    const next = (st) => { s.stage = st; put('zs2', s); };
+    if (s.stage === 'pkg') {
+      if (/\.msix[\s\S]{0,40}Validated/.test(main())) { next('text'); return a.slug + ': package already there'; }
+      next('text'); const r = await Z.pkg(a.slug); return a.slug + ': package ' + JSON.stringify(r);
+    }
+    if (s.stage === 'text') { const ok = await Z.text(a.slug, a.pid); next('wait'); return a.slug + ': text import ' + ok; }
+    if (s.stage === 'wait') { if (/Saving \d+ of/.test(main())) return a.slug + ': still saving text'; next('shots'); go(sub + '/listings?languageid=4'); return a.slug + ': text saved'; }
+    if (s.stage === 'shots') {
+      for (let n = Z.count() + 1; n <= a.shots; n++) { const b = Z.count(); await Z.upShot(a.slug, n); for (let k = 0; k < 20 && Z.count() <= b; k++) await W(1000); }
+      const c = Z.count(); if (c < a.shots) return a.slug + ': screenshots ' + c + '/' + a.shots + ' (run again)';
+      next('copy'); await W(2000); const b = saveBtn(); if (b) b.click(); return a.slug + ': screenshots ' + c + ' saved';
+    }
+    if (s.stage === 'copy') { if (/Saving \d+ of/.test(main())) return 'busy'; const n = await Z.copyShots(a.pid); next('opts'); return a.slug + ': copied ' + n + ' screenshots to all languages'; }
+    if (s.stage === 'opts') {
+      if (/Saving \d+ of/.test(main())) { go(ov); s.stage = 'copywait'; }
+      const extra = a.kind === 'tool' ? 'read the CSV, Excel and PDF files the user opens,' : 'print receipts and reports,';
+      const r = Z.options(a.name, extra); next('check'); await W(6000); return a.slug + ': options ' + JSON.stringify(r);
+    }
+    if (s.stage === 'check') {
+      if (/Saving \d+ of/.test(main())) return a.slug + ': still saving';
+      const t = main(); const inc = (t.match(/Incomplete|Not started/g) || []).length;
+      s.i++; s.stage = 'pkg'; put('zs2', s); const n = q[s.i]; if (n) go('/en-us/dashboard/products/' + n.pid + '/submissions/' + n.sid + '/packages');
+      return a.slug + ': ' + (inc ? inc + ' section(s) still incomplete' : 'draft complete') + (n ? ' -> next ' + n.slug : ' -> all done');
+    }
+    return 'stage ' + s.stage;
+  };
+  window.ZE = ZE; return 'phase 2 ready';
+})();

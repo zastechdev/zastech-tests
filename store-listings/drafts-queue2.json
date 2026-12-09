@@ -1,0 +1,202 @@
+[
+{
+"pid": "9N106QD3K9SP",
+"sid": "1152921505702651072",
+"slug": "duplicate-payment-finder",
+"name": "Duplicate Payment Finder",
+"kind": "tool",
+"shots": 1
+},
+{
+"pid": "9MWNB545KQK4",
+"sid": "1152921505702651447",
+"slug": "vendor-master-auditor",
+"name": "Vendor Master Auditor",
+"kind": "tool",
+"shots": 1
+},
+{
+"pid": "9NPXWDD0652T",
+"sid": "1152921505702651034",
+"slug": "payroll-change-checker",
+"name": "Payroll Change Checker",
+"kind": "tool",
+"shots": 1
+},
+{
+"pid": "9NXDM73SB3C7",
+"sid": "1152921505702650643",
+"slug": "data-quality-profiler",
+"name": "Data Quality Profiler",
+"kind": "tool",
+"shots": 1
+},
+{
+"pid": "9NVPBMP3QJ6B",
+"sid": "1152921505702650978",
+"slug": "pii-scanner",
+"name": "PII Scanner",
+"kind": "tool",
+"shots": 1
+},
+{
+"pid": "9P2B5SH5T1JT",
+"sid": "1152921505702651214",
+"slug": "saas-metrics",
+"name": "SaaS Metrics",
+"kind": "tool",
+"shots": 1
+},
+{
+"pid": "9NPJCSBCL67S",
+"sid": "1152921505702651497",
+"slug": "customer-rfm-segmenter",
+"name": "Customer RFM Segmenter",
+"kind": "tool",
+"shots": 1
+},
+{
+"pid": "9PK74CPD5TNB",
+"sid": "1152921505702651289",
+"slug": "inventory-abc-planner",
+"name": "Inventory ABC Planner",
+"kind": "tool",
+"shots": 1
+},
+{
+"pid": "9NCDZLWSX8BN",
+"sid": "1152921505702650884",
+"slug": "recurring-charges-finder",
+"name": "Recurring Charges Finder",
+"kind": "tool",
+"shots": 1
+},
+{
+"pid": "9N954CVKW3VC",
+"sid": "1152921505702650819",
+"slug": "installment-manager",
+"name": "Installment Manager",
+"kind": "software",
+"shots": 4
+},
+{
+"pid": "9N4K1CNW5P9F",
+"sid": "1152921505702651265",
+"slug": "diagnostic-lab-manager",
+"name": "Lab Manager",
+"kind": "software",
+"shots": 4
+},
+{
+"pid": "9PP1FBWWGKWP",
+"sid": "1152921505702651434",
+"slug": "real-estate-developer-manager",
+"name": "Real Estate Developer Manager",
+"kind": "software",
+"shots": 4
+},
+{
+"pid": "9NQ8N4VR8QHJ",
+"sid": "1152921505702650305",
+"slug": "construction-cost-manager",
+"name": "Construction Cost Manager",
+"kind": "software",
+"shots": 4
+},
+{
+"pid": "9NX255XH5L3L",
+"sid": "1152921505702651156",
+"slug": "manufacturing-production-manager",
+"name": "Manufacturing Manager",
+"kind": "software",
+"shots": 4
+},
+{
+"pid": "9NXTPCG0H1GR",
+"sid": "1152921505702651222",
+"slug": "hr-attendance-manager",
+"name": "HR & Attendance Manager",
+"kind": "software",
+"shots": 4
+},
+{
+"pid": "9MT6PB0FF0B4",
+"sid": "1152921505702651256",
+"slug": "hotel-guesthouse-manager",
+"name": "Hotel Manager",
+"kind": "software",
+"shots": 4
+},
+{
+"pid": "9NBV4J73TX4L",
+"sid": "1152921505702650937",
+"slug": "distribution-field-sales-manager",
+"name": "Distribution Manager",
+"kind": "software",
+"shots": 4
+},
+{
+"pid": "9NL68WHM8VHB",
+"sid": "1152921505702650899",
+"slug": "fleet-transport-manager",
+"name": "Fleet Manager",
+"kind": "software",
+"shots": 4
+},
+{
+"pid": "9PJXS6KF5H2W",
+"sid": "1152921505702650610",
+"slug": "car-showroom-manager",
+"name": "Car Showroom Manager",
+"kind": "software",
+"shots": 4
+},
+{
+"pid": "9NNZSXD0LH05",
+"sid": "1152921505702651138",
+"slug": "gym-fitness-manager",
+"name": "Gym & Fitness Manager",
+"kind": "software",
+"shots": 4
+},
+{
+"pid": "9N9DP6CV2TJ8",
+"sid": "1152921505702651438",
+"slug": "rental-property-manager",
+"name": "Rental Property Manager",
+"kind": "software",
+"shots": 4
+},
+{
+"pid": "9P4WMS4S2WB0",
+"sid": "1152921505702651647",
+"slug": "auto-repair-workshop-manager",
+"name": "Auto Workshop Manager",
+"kind": "software",
+"shots": 4
+},
+{
+"pid": "9P93W29ZWXPC",
+"sid": "1152921505702651131",
+"slug": "event-banquet-hall-manager",
+"name": "Event Hall Manager",
+"kind": "software",
+"shots": 4
+},
+{
+"pid": "9NJCCT6S0KPX",
+"sid": "1152921505702651419",
+"slug": "timesheet-billing-analyzer",
+"name": "Timesheet Billing Analyzer",
+"kind": "tool",
+"shots": 1
+},
+{
+"pid": "9NZK157B6W9S",
+"sid": "1152921505702650961",
+"slug": "email-list-cleaner",
+"name": "Email List Cleaner",
+"kind": "tool",
+"shots": 1
+}
+]
