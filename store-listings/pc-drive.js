@@ -93,7 +93,7 @@
     await W(6000);
     const next = (st) => { s.stage = st; put('zs2', s); };
     if (s.stage === 'pkg') {
-      if (/\.msix[\s\S]{0,40}Validated/.test(main())) { next('text'); return a.slug + ': package already there'; }
+      if (main().includes(a.slug + '.msix')) { const sv = document.querySelector('input[value="Save"]'); next('text'); if (sv && !/Validated/.test(main())) sv.click(); else go(ov); return a.slug + ': package already there'; }
       for (let k = 0; k < 20 && !document.querySelector('input[type=file]'); k++) await W(500);
       const r = await Z.pkg(a.slug); return a.slug + ': package ' + JSON.stringify(r) + ' (run again to confirm)';
     }
