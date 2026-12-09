@@ -14,12 +14,18 @@
   ZD.pick = async (label, text) => {
     const host = await until(() => deep((e) => e.tagName === 'HE-SELECT' && e.getAttribute('label') === label)[0], 15000);
     if (!host) return 'no ' + label;
-    host.scrollIntoView({ block: 'center' }); await W(500);
-    const inp = host.shadowRoot && host.shadowRoot.querySelector('input'); (inp || host).click(); await W(800);
-    const opt = await until(() => [...host.querySelectorAll('he-option'), ...deep((e) => e.getAttribute('role') === 'option' && e.tagName !== 'OPTION')]
-      .find((o) => o.textContent.replace(/\s+/g, ' ').trim() === text && o.getClientRects().length), 10000);
-    if (!opt) return 'no option ' + text;
-    opt.click(); await W(1200); return 'ok';
+    const find = () => [...host.querySelectorAll('he-option'), ...deep((e) => e.getAttribute('role') === 'option' && e.tagName !== 'OPTION')]
+      .find((o) => o.textContent.replace(/\s+/g, ' ').trim() === text && o.getClientRects().length);
+    for (let k = 0; k < 6; k++) {
+      host.scrollIntoView({ block: 'center' }); await W(600);
+      const inp = (host.shadowRoot && host.shadowRoot.querySelector('input')) || host; const r = inp.getBoundingClientRect();
+      const o = { bubbles: true, composed: true, clientX: r.x + 10, clientY: r.y + 5, button: 0, pointerType: 'mouse' };
+      ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click'].forEach((t) => inp.dispatchEvent(t.startsWith('pointer') ? new PointerEvent(t, o) : new MouseEvent(t, o)));
+      const opt = await until(find, 3000);
+      if (opt) { opt.click(); await W(1200); return 'ok'; }
+      inp.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, composed: true })); document.body.click(); await W(2500);
+    }
+    return 'no option ' + text;
   };
   ZD.step = async () => {
     const q = get('zq', []), s = get('zs', {});
