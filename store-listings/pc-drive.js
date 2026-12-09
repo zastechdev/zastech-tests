@@ -86,6 +86,7 @@
     const sub = '/en-us/dashboard/products/' + a.pid + '/submissions/' + a.sid;
     const ov = '/en-us/dashboard/products/' + a.pid + '/overview';
     const page = { pkg: sub + '/packages', text: ov, wait: ov, shots: sub + '/listings?languageid=4', copy: ov, opts: sub + '/options', check: ov }[s.stage];
+    if (/Saving \d+ of/.test(main())) return a.slug + ': busy saving (' + s.stage + ')';
     if (s.stage === 'pkg' && location.pathname === ov) { await W(4000); if (/\.msix\s*\n\s*Validated/.test(main())) { s.stage = 'text'; put('zs2', s); } }
     const page2 = s.stage === 'pkg' ? page : { text: ov, wait: ov, shots: sub + '/listings?languageid=4', copy: ov, opts: sub + '/options', check: ov }[s.stage];
     if (location.pathname + location.search !== page2) { go(page2); return 'going to ' + s.stage + ' of ' + a.slug; }
