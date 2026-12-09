@@ -49,7 +49,7 @@
     const sel = (n, v) => { const s = document.querySelector('select[name=' + n + ']'); const o = [...s.options].find((o) => o.value === v || o.text.trim() === v); s.value = o.value; s.dispatchEvent(new Event('change', { bubbles: true })); return o.text; };
     const r = [sel('CategorySelect', cat)]; await W(800); if (sub) r.push(sel('SubcategorySelect', sub)); r.push(sel('privacyPolicySelection', 'Yes')); await W(1000);
     const setIn = (lab, v) => { const e = [...document.querySelectorAll('input')].find((e) => e.offsetParent && e.getAttribute('aria-label') === lab); const s = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set; e.focus(); s.call(e, v); ['input', 'change', 'keyup', 'blur'].forEach((t) => e.dispatchEvent(new Event(t, { bubbles: true }))); };
-    setIn('Apps privacy policy URL', 'https://zastech.dev/privacy/'); setIn('Apps website URL', 'https://zastech.dev/software/' + slug + '/'); setIn('Apps support contact URL', 'https://zastech.dev/contact/');
+    setIn('Apps privacy policy URL', 'https://zastech.dev/privacy/'); setIn('Apps website URL', /^https:/.test(slug) ? slug : 'https://zastech.dev/software/' + slug + '/'); setIn('Apps support contact URL', 'https://zastech.dev/contact/');
     const p = [...document.querySelectorAll('he-checkbox')].find((e) => e.offsetParent && /Microsoft Store commerce/.test(e.textContent)); if (!p.checked) p.click(); await W(500); r.push(p.checked);
     r.push(clickSave('Save')); return r;
   };
