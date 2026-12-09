@@ -91,7 +91,8 @@
     const next = (st) => { s.stage = st; put('zs2', s); };
     if (s.stage === 'pkg') {
       if (/\.msix[\s\S]{0,40}Validated/.test(main())) { next('text'); return a.slug + ': package already there'; }
-      next('text'); const r = await Z.pkg(a.slug); return a.slug + ': package ' + JSON.stringify(r);
+      for (let k = 0; k < 20 && !document.querySelector('input[type=file]'); k++) await W(500);
+      const r = await Z.pkg(a.slug); return a.slug + ': package ' + JSON.stringify(r) + ' (run again to confirm)';
     }
     if (s.stage === 'text') { const ok = await Z.text(a.slug, a.pid); next('wait'); return a.slug + ': text import ' + ok; }
     if (s.stage === 'wait') { if (/Saving \d+ of/.test(main())) return a.slug + ': still saving text'; next('shots'); go(sub + '/listings?languageid=4'); return a.slug + ': text saved'; }
