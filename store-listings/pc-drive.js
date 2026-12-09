@@ -97,14 +97,14 @@
       for (let k = 0; k < 20 && !document.querySelector('input[type=file]'); k++) await W(500);
       const r = await Z.pkg(a.slug); return a.slug + ': package ' + JSON.stringify(r) + ' (run again to confirm)';
     }
-    if (s.stage === 'text') { const ok = await Z.text(a.slug, a.pid); next('wait'); return a.slug + ': text import ' + ok; }
+    if (s.stage === 'text') { const ok = await Z.text(a.slug, a.pid); for (let k = 0; k < 16 && !/Saving \d+ of/.test(main()); k++) await W(500); next('wait'); return a.slug + ': text import ' + ok; }
     if (s.stage === 'wait') { if (/Saving \d+ of/.test(main())) return a.slug + ': still saving text'; next('shots'); go(sub + '/listings?languageid=4'); return a.slug + ': text saved'; }
     if (s.stage === 'shots') {
       for (let n = Z.count() + 1; n <= a.shots; n++) { const b = Z.count(); await Z.upShot(a.slug, n); for (let k = 0; k < 20 && Z.count() <= b; k++) await W(1000); }
       const c = Z.count(); if (c < a.shots) return a.slug + ': screenshots ' + c + '/' + a.shots + ' (run again)';
       next('copy'); await W(2000); const b = saveBtn(); if (b) b.click(); return a.slug + ': screenshots ' + c + ' saved';
     }
-    if (s.stage === 'copy') { if (/Saving \d+ of/.test(main())) return 'busy'; const n = await Z.copyShots(a.pid); next('opts'); return a.slug + ': copied ' + n + ' screenshots to all languages'; }
+    if (s.stage === 'copy') { if (/Saving \d+ of/.test(main())) return 'busy'; const n = await Z.copyShots(a.pid); for (let k = 0; k < 16 && !/Saving \d+ of/.test(main()); k++) await W(500); for (let k = 0; k < 30 && /Saving \d+ of/.test(main()); k++) await W(1000); next('opts'); return a.slug + ': copied ' + n + ' screenshots to all languages'; }
     if (s.stage === 'opts') {
       if (/Saving \d+ of/.test(main())) { go(ov); s.stage = 'copywait'; }
       const extra = a.kind === 'tool' ? 'read the CSV, Excel and PDF files the user opens,' : 'print receipts and reports,';
