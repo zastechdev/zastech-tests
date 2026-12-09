@@ -17,6 +17,7 @@
     const find = () => [...host.querySelectorAll('he-option'), ...deep((e) => e.getAttribute('role') === 'option' && e.tagName !== 'OPTION')]
       .find((o) => o.textContent.replace(/\s+/g, ' ').trim() === text && o.getClientRects().length);
     for (let k = 0; k < 6; k++) {
+      const open = find(); if (open) { open.click(); await W(1200); return 'ok'; }
       host.scrollIntoView({ block: 'center' }); await W(600);
       const inp = (host.shadowRoot && host.shadowRoot.querySelector('input')) || host; const r = inp.getBoundingClientRect();
       const o = { bubbles: true, composed: true, clientX: r.x + 10, clientY: r.y + 5, button: 0, pointerType: 'mouse' };
