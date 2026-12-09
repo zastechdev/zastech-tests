@@ -40,6 +40,8 @@
       if (!sid) return 'no submission id for ' + a.slug;
       s.sid = sid; s.stage = 'price'; put('zs', s); go(base(a.pid) + '/submissions/' + sid + '/availability'); return a.slug + ': submission ' + sid;
     }
+    const page = { price: '/availability', props: '/properties', ages: '/ageratings' }[s.stage];
+    if (page && !at.includes(s.sid + page)) { go(base(a.pid) + '/submissions/' + s.sid + page); return 'going to ' + s.stage + ' of ' + a.slug; }
     if (s.stage === 'price') {
       await until(() => /Base price/.test(document.body.innerText), 20000);
       const bp = [...document.querySelectorAll('*')].find((e) => e.childElementCount === 0 && e.textContent.trim() === 'Base price'); if (bp) bp.scrollIntoView(); await W(1500);
