@@ -1,0 +1,27 @@
+name: translate-listings
+# Manual. Translates the new store listings into 16 languages with the language factory
+# (Meta NLLB-200, CPU). One job per language, in parallel. Download the "i18n-*" artifacts.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: [ar, bn, de, es, fr, hi, id, ja, ko, pt, ru, sw, tr, ur, vi, zh]
+    defaults:
+      run:
+        working-directory: store-listings/translate
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: pip install -q ctranslate2 tokenizers huggingface_hub
+      - name: Model
+        run: python3 -c "from huggingface_hub import snapshot_download; snapshot_download('OpenNMT/nllb-200-distilled-1.3B-ct2-int8', local_dir='/tmp/nllb')"
+      - run: python3 more.py --model /tmp/nllb --lang ${{ matrix.lang }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "i18n-${{ matrix.lang }}", path: store-listings/translate/i18n/${{ matrix.lang }}.json, retention-days: 3 }

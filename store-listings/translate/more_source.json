@@ -1,0 +1,1960 @@
+[
+ {
+  "kind": "software",
+  "folder": "car_showroom",
+  "slug": "car-showroom-manager",
+  "name": "Car Showroom Manager by zastech",
+  "title": "Car stock, deals, profit per car and leads for showrooms and dealers",
+  "lead": "Stock with chassis and engine numbers, purchase and refurbishment costs, deals with token, bank lease or installments, payments, profit per car, salesman commission and a lead book with follow-ups. For used and new car showrooms, dealers and consignment lots. Works offline in your browser, on Windows and on Android.",
+  "features": [
+   [
+    "Stock with full details",
+    "Registration, chassis, engine number, mileage, source and asking price for every car."
+   ],
+   [
+    "True cost per car",
+    "Purchase price plus repairs, paint, parts and transfer costs, so profit is real."
+   ],
+   [
+    "Deals and payments",
+    "Token, cash, bank lease or monthly installments, with receipts and balances."
+   ],
+   [
+    "Delivery letter",
+    "Print the sale invoice and a delivery letter with chassis and engine numbers."
+   ],
+   [
+    "Lead book",
+    "Buyers with budget and wishes, follow-up dates, stages and matching cars in stock."
+   ],
+   [
+    "Profit reports",
+    "Profit per car, sales by salesman, stock aging and leads by source."
+   ]
+  ],
+  "faq": [
+   [
+    "Who is it for?",
+    "Used car showrooms, new car dealers, consignment lots and individual car traders."
+   ],
+   [
+    "What is free and what is in Pro?",
+    "The free version has every feature for up to 10 cars. Pro removes the limit, takes the zastech line off invoices and letters, and adds CSV exports."
+   ],
+   [
+    "What does Pro cost?",
+    "Pro is a one-time payment of $99, with no subscription. One license works in the browser, on Windows and on Android."
+   ],
+   [
+    "Can it handle consignment cars?",
+    "Yes. Mark the car as Consignment and enter your commission; profit on the deal uses the commission, not the sale price."
+   ],
+   [
+    "Does it need the internet?",
+    "No. It runs offline in your browser, on Windows and on Android, and your records stay on your own device. You only need a connection to download it or activate Pro."
+   ],
+   [
+    "Can I move my data or keep a safe copy?",
+    "Yes. Settings has a one-click backup file you can keep on a USB drive or cloud folder and restore on any computer or phone. Lists also import from CSV or Excel."
+   ],
+   [
+    "Which languages does it support?",
+    "17: English, Arabic, Urdu, Hindi, Bengali, Chinese, Spanish, French, Portuguese, Russian, German, Turkish, Indonesian, Japanese, Korean, Swahili and Vietnamese, with right-to-left screens for Arabic and Urdu and any currency symbol. Printed documents are in English."
+   ]
+  ],
+  "category": "Automotive"
+ },
+ {
+  "kind": "software",
+  "folder": "construction_manager",
+  "slug": "construction-cost-manager",
+  "name": "Construction Cost Manager by zastech",
+  "title": "Budget vs actual, site expenses and subcontractors for contractors",
+  "lead": "Bill of quantities budget, site expenses, materials, subcontractor bills with retention and client payments, with budget vs actual for every project. For building contractors, civil engineers and construction companies. Works offline in your browser, on Windows and on Android.",
+  "features": [
+   [
+    "BOQ budget",
+    "Enter the bill of quantities with quantity and rate; the budget per category is worked out for you."
+   ],
+   [
+    "Site expenses",
+    "Record materials, labour, equipment, transport and site costs as they happen, from the office or the site."
+   ],
+   [
+    "Budget vs actual",
+    "See spending against budget per category, with a warning when a project nears or passes its budget."
+   ],
+   [
+    "Subcontractor bills",
+    "Bills, retention held, payments made and what is payable now, per subcontractor."
+   ],
+   [
+    "Client payments",
+    "Record interim payment certificates and advances, and see what the client still owes."
+   ],
+   [
+    "Profit and cash flow",
+    "Project profitability, cost by category and monthly cash in and out."
+   ]
+  ],
+  "faq": [
+   [
+    "Who is it for?",
+    "Building contractors, civil and MEP contractors, interior fit-out companies and builders running several sites."
+   ],
+   [
+    "What is free and what is in Pro?",
+    "The free version has every feature for up to 2 projects. Pro removes the limit, takes the zastech line off reports, and adds CSV exports."
+   ],
+   [
+    "What does Pro cost?",
+    "Pro is a one-time payment of $99, with no subscription. One license works in the browser, on Windows and on Android."
+   ],
+   [
+    "Can site engineers enter expenses on their phone?",
+    "Yes. The Android version records expenses on site. Each device keeps its own records today; move them to the office computer with a backup file."
+   ],
+   [
+    "Does it need the internet?",
+    "No. It runs offline in your browser, on Windows and on Android, and your records stay on your own device. You only need a connection to download it or activate Pro."
+   ],
+   [
+    "Can I move my data or keep a safe copy?",
+    "Yes. Settings has a one-click backup file you can keep on a USB drive or cloud folder and restore on any computer or phone. Lists also import from CSV or Excel."
+   ],
+   [
+    "Which languages does it support?",
+    "17: English, Arabic, Urdu, Hindi, Bengali, Chinese, Spanish, French, Portuguese, Russian, German, Turkish, Indonesian, Japanese, Korean, Swahili and Vietnamese, with right-to-left screens for Arabic and Urdu and any currency symbol. Printed documents are in English."
+   ]
+  ],
+  "category": "Construction"
+ },
+ {
+  "kind": "tool",
+  "folder": "data_profiler",
+  "slug": "data-quality-profiler",
+  "name": "Data Quality Profiler",
+  "title": "Know what is wrong with a dataset before you use it",
+  "lead": "Load any CSV or Excel file. Every column is profiled (type, fill rate, distinct values, range) and checked for blanks, invalid dates and emails, outliers, mixed formats, inconsistent spellings and duplicate rows or keys.",
+  "highlights": [
+   "Quality score out of 100",
+   "Every column profiled",
+   "Before any import"
+  ],
+  "features": [
+   [
+    "Column profile",
+    "Type, fill rate, distinct values, min and max for every column."
+   ],
+   [
+    "Invalid values",
+    "Impossible dates, broken emails, text in number columns."
+   ],
+   [
+    "Outliers",
+    "Extreme values found with the interquartile range."
+   ],
+   [
+    "Spelling variants",
+    "\"US\", \"us\" and \"U.S.\" spotted as the same value."
+   ],
+   [
+    "Duplicates",
+    "Duplicate rows and duplicate keys."
+   ],
+   [
+    "Quality score",
+    "One score to compare files and track improvement."
+   ]
+  ],
+  "steps": [
+   [
+    "Load the file",
+    "Any CSV or XLSX: exports, migrations, vendor feeds."
+   ],
+   [
+    "Choose the key",
+    "Optionally pick the ID column to check for duplicates."
+   ],
+   [
+    "Fix before import",
+    "Fix the high-severity issues, then import with confidence."
+   ]
+  ],
+  "free": [
+   "Run every check and see all results on screen, free",
+   "3 free Pro uses: printable reports and CSV exports",
+   "No signup, no card"
+  ],
+  "pro": [
+   "Unlimited CSV exports and printable reports",
+   "One license for browser, Windows and Android",
+   "Works offline, checks the license every few days"
+  ],
+  "faq": [
+   [
+    "What file sizes work?",
+    "Up to 20 MB per file, typically hundreds of thousands of rows."
+   ],
+   [
+    "Is the file uploaded?",
+    "No. It is profiled on your device."
+   ],
+   [
+    "Does it change my file?",
+    "No. It only reads it and reports what it finds."
+   ],
+   [
+    "Which types are detected?",
+    "Numbers, dates, emails, yes/no values and text."
+   ],
+   [
+    "Who is it for?",
+    "Anyone importing data into a CRM, ERP or database, and analysts receiving files from others."
+   ]
+  ],
+  "category": "Data and documents"
+ },
+ {
+  "kind": "software",
+  "folder": "distribution_manager",
+  "slug": "distribution-field-sales-manager",
+  "name": "Distribution Manager by zastech",
+  "title": "Order booking, routes, load sheets, invoices and collections for distributors",
+  "lead": "Order booking by salesmen, routes and visit days, van load sheets, invoices and delivery challans, shop balances with credit limits, collections, returns and stock. For FMCG distributors, wholesalers and dealers who supply shops. Works offline in your browser, on Windows and on Android.",
+  "features": [
+   [
+    "Order booking",
+    "Salesmen book orders per shop with quantities, free scheme items and discount, on Android or PC."
+   ],
+   [
+    "Van load sheet",
+    "All booked orders added up by product, so the van is loaded correctly in one go."
+   ],
+   [
+    "Invoices and challans",
+    "Print the invoice when the order is delivered, with the shop's balance on it."
+   ],
+   [
+    "Credit control",
+    "Credit limit per shop, balances, days since last payment and a list of shops over their limit."
+   ],
+   [
+    "Collections and returns",
+    "Record payments and returns; balances and stock update automatically."
+   ],
+   [
+    "Sales reports",
+    "Sales by salesman and by product, receivable by route, shop aging and stock value."
+   ]
+  ],
+  "faq": [
+   [
+    "Who is it for?",
+    "FMCG, pharma, beverage, tobacco, dairy and food distributors, wholesalers and company dealers who supply retail shops."
+   ],
+   [
+    "What is free and what is in Pro?",
+    "The free version has every feature for up to 25 shops. Pro removes the limit, takes the zastech line off invoices, and adds CSV exports."
+   ],
+   [
+    "What does Pro cost?",
+    "Pro is a one-time payment of $99, with no subscription. One license works in the browser, on Windows and on Android."
+   ],
+   [
+    "Can salesmen book orders on their phones?",
+    "Yes, with the Android app offline. Each device keeps its own records today; move them to the office computer with a backup file."
+   ],
+   [
+    "Does it need the internet?",
+    "No. It runs offline in your browser, on Windows and on Android, and your records stay on your own device. You only need a connection to download it or activate Pro."
+   ],
+   [
+    "Can I move my data or keep a safe copy?",
+    "Yes. Settings has a one-click backup file you can keep on a USB drive or cloud folder and restore on any computer or phone. Lists also import from CSV or Excel."
+   ],
+   [
+    "Which languages does it support?",
+    "17: English, Arabic, Urdu, Hindi, Bengali, Chinese, Spanish, French, Portuguese, Russian, German, Turkish, Indonesian, Japanese, Korean, Swahili and Vietnamese, with right-to-left screens for Arabic and Urdu and any currency symbol. Printed documents are in English."
+   ]
+  ],
+  "category": "Distribution"
+ },
+ {
+  "kind": "tool",
+  "folder": "duplicate_payments",
+  "slug": "duplicate-payment-finder",
+  "name": "Duplicate Payment Finder",
+  "title": "Find bills you paid twice",
+  "lead": "Load your payments or AP ledger. Pairs with the same vendor and amount are matched even when the vendor name, invoice number or date differ slightly, ranked by how likely they are true duplicates.",
+  "highlights": [
+   "Fuzzy vendor matching",
+   "Invoice number variants",
+   "Amount at risk totalled"
+  ],
+  "features": [
+   [
+    "Fuzzy vendors",
+    "\"Atlas Supplies Ltd\" and \"Atlas Supplies\" are treated as one vendor."
+   ],
+   [
+    "Invoice variants",
+    "INV-2041, INV2041 and INV 2041 count as the same invoice."
+   ],
+   [
+    "Date window",
+    "Same vendor and amount within a window you choose."
+   ],
+   [
+    "Money at risk",
+    "Every pair is valued so you chase the biggest first."
+   ],
+   [
+    "Likelihood",
+    "Same invoice number ranks above same amount only."
+   ],
+   [
+    "Recovery list",
+    "Export the pairs and send them to vendors for credit."
+   ]
+  ],
+  "steps": [
+   [
+    "Export payments",
+    "Export paid bills or the AP ledger from your accounting system."
+   ],
+   [
+    "Check the columns",
+    "Vendor, amount, invoice number and date are detected for you."
+   ],
+   [
+    "Recover",
+    "Confirm each pair, then request refunds or credit notes."
+   ]
+  ],
+  "free": [
+   "Run every check and see all results on screen, free",
+   "3 free Pro uses: printable reports and CSV exports of duplicates",
+   "No signup, no card"
+  ],
+  "pro": [
+   "Unlimited CSV exports and printable reports",
+   "One license for browser, Windows and Android",
+   "Works offline, checks the license every few days"
+  ],
+  "faq": [
+   [
+    "How much do companies usually find?",
+    "Duplicate payments are commonly estimated at 0.1% to 0.5% of spend; one recovered bill often pays for the tool many times over."
+   ],
+   [
+    "Does it need invoice numbers?",
+    "No, but they make matches far more reliable. Without them it uses vendor, amount and date."
+   ],
+   [
+    "Is my payment data uploaded?",
+    "No. Everything runs on your device."
+   ],
+   [
+    "Which systems can I export from?",
+    "Any accounting or ERP system that exports CSV or Excel."
+   ],
+   [
+    "Will it flag regular monthly bills?",
+    "Only if the same amount repeats within your chosen day window; widen or narrow it to suit."
+   ]
+  ],
+  "category": "Finance"
+ },
+ {
+  "kind": "tool",
+  "folder": "email_cleaner",
+  "slug": "email-list-cleaner",
+  "name": "Email List Cleaner",
+  "title": "Clean an email list before you send",
+  "lead": "Load a contact list from your CRM, newsletter tool or a spreadsheet. Invalid, disposable and duplicate addresses are removed, common domain typos are fixed and role inboxes are flagged, so fewer emails bounce.",
+  "highlights": [
+   "Typos fixed (gmial.com)",
+   "Disposable inboxes removed",
+   "Gmail duplicates merged"
+  ],
+  "features": [
+   [
+    "Syntax check",
+    "Malformed addresses that would bounce are removed."
+   ],
+   [
+    "Typo fixes",
+    "gmial.com, hotmail.con and other common slips are corrected."
+   ],
+   [
+    "Disposable inboxes",
+    "Temporary addresses like mailinator are dropped."
+   ],
+   [
+    "Smart duplicates",
+    "Gmail dots, capitals and +tags are treated as one mailbox."
+   ],
+   [
+    "Role inboxes",
+    "info@, sales@ and support@ are flagged or kept, your choice."
+   ],
+   [
+    "Import-ready",
+    "Export the clean list as CSV for Mailchimp, Brevo or your CRM."
+   ]
+  ],
+  "steps": [
+   [
+    "Export contacts",
+    "Export your list from a CRM, newsletter tool or spreadsheet."
+   ],
+   [
+    "Check the columns",
+    "The email and name columns are detected for you."
+   ],
+   [
+    "Import",
+    "Export the clean list and import it back before your next send."
+   ]
+  ],
+  "free": [
+   "Run every check and see all results on screen, free",
+   "3 free Pro uses: printable reports and CSV exports of the clean list",
+   "No signup, no card"
+  ],
+  "pro": [
+   "Unlimited CSV exports and printable reports",
+   "One license for browser, Windows and Android",
+   "Works offline, checks the license every few days"
+  ],
+  "faq": [
+   [
+    "Does it check if a mailbox really exists?",
+    "No. It works offline and never contacts mail servers, so your list stays private. It removes invalid, disposable, mistyped and duplicate addresses, which are the most common causes of bounces."
+   ],
+   [
+    "How big a list can it handle?",
+    "Tens of thousands of rows in the browser; larger lists work best in the Windows app."
+   ],
+   [
+    "Is my list uploaded?",
+    "No. Everything runs on your device."
+   ],
+   [
+    "Which tools can I import the result into?",
+    "Any that accept CSV, including Mailchimp, Brevo, HubSpot, Klaviyo and Zoho."
+   ],
+   [
+    "Why remove role addresses?",
+    "Shared inboxes such as info@ engage less and are more likely to mark mail as spam. You can choose to keep them."
+   ]
+  ],
+  "category": "Data and documents"
+ },
+ {
+  "kind": "software",
+  "folder": "event_hall_manager",
+  "slug": "event-banquet-hall-manager",
+  "name": "Event Hall Manager by zastech",
+  "title": "Hall bookings, advances, menus and profit per event for marriage and banquet halls",
+  "lead": "Bookings by hall, date and slot with automatic double-booking checks, per-head menus, hall charges and extras, advances and balances, event costs and profit per event, and printed booking confirmations. For marriage halls, marquees, banquet halls and event venues. Works offline in your browser, on Windows and on Android.",
+  "features": [
+   [
+    "Booking calendar",
+    "Every booking by date, hall and slot: lunch, dinner or full day."
+   ],
+   [
+    "Double-booking check",
+    "A hall cannot be booked twice for the same date and slot."
+   ],
+   [
+    "Menus and per-head",
+    "Menus with per-head rates; totals include hall charges, decor and discounts."
+   ],
+   [
+    "Advances and balances",
+    "Advance, part and final payments, with the balance due before the event."
+   ],
+   [
+    "Profit per event",
+    "Food, staff, decor and other costs against revenue for every event."
+   ],
+   [
+    "Confirmations",
+    "Print or share a booking confirmation with menu, charges and payments."
+   ]
+  ],
+  "faq": [
+   [
+    "Who is it for?",
+    "Marriage halls, marquees, banquet halls, farmhouses, hotels with event halls and conference venues."
+   ],
+   [
+    "What is free and what is in Pro?",
+    "The free version has every feature for up to 20 bookings. Pro removes the limit, takes the zastech line off confirmations, and adds CSV exports."
+   ],
+   [
+    "Does it stop double bookings?",
+    "Yes. Saving a booking for a hall, date and slot that is already taken is refused, and a full-day booking blocks both slots."
+   ],
+   [
+    "Can it check hall capacity?",
+    "Yes. Set the seating capacity of each hall; a booking with more guests is refused."
+   ],
+   [
+    "What does Pro cost?",
+    "Pro is a one-time payment of $79, with no subscription. One license works in one browser, on one Windows PC and on one Android device."
+   ],
+   [
+    "Does it need the internet?",
+    "No. It runs offline in your browser, on Windows and on Android, and your records stay on your own device. You only need a connection to download it or activate Pro."
+   ],
+   [
+    "Can I move my data or keep a safe copy?",
+    "Yes. Settings has a one-click backup file you can keep on a USB drive or cloud folder and restore on any computer or phone. Lists also import from CSV or Excel."
+   ],
+   [
+    "Which languages does it support?",
+    "17: English, Arabic, Urdu, Hindi, Bengali, Chinese, Spanish, French, Portuguese, Russian, German, Turkish, Indonesian, Japanese, Korean, Swahili and Vietnamese, with right-to-left screens for Arabic and Urdu and any currency symbol. Printed documents are in English."
+   ]
+  ],
+  "category": "Events"
+ },
+ {
+  "kind": "software",
+  "folder": "fleet_manager",
+  "slug": "fleet-transport-manager",
+  "name": "Fleet Manager by zastech",
+  "title": "Trips, fuel, maintenance and profit per vehicle for transport companies",
+  "lead": "Trips with freight income, fuel with km per litre, maintenance, tolls and driver expenses, document expiry alerts and profit per vehicle. For goods transporters, logistics companies, bus and van operators and company fleets. Works offline in your browser, on Windows and on Android.",
+  "features": [
+   [
+    "Trips and freight",
+    "Every trip with route, customer, goods, odometer readings, freight and driver advance."
+   ],
+   [
+    "Fuel and km per litre",
+    "Fuel entries with odometer readings show the real km per litre of each vehicle."
+   ],
+   [
+    "Maintenance log",
+    "Services, tyres, batteries and repairs with workshop, odometer and cost."
+   ],
+   [
+    "Document alerts",
+    "Insurance, fitness, token tax, tracker and driving license dates, with warnings 30 days ahead."
+   ],
+   [
+    "Profit per vehicle",
+    "Income minus fuel, maintenance and trip costs for every vehicle, every month."
+   ],
+   [
+    "Trip sheets",
+    "Print a trip sheet or bilty with expenses and trip profit."
+   ]
+  ],
+  "faq": [
+   [
+    "Who is it for?",
+    "Goods transporters, logistics and courier companies, bus, coaster and van operators, rent-a-car businesses and company fleets."
+   ],
+   [
+    "What is free and what is in Pro?",
+    "The free version has every feature for up to 3 vehicles. Pro removes the limit, takes the zastech line off trip sheets, and adds CSV exports."
+   ],
+   [
+    "What does Pro cost?",
+    "Pro is a one-time payment of $79, with no subscription. One license works in the browser, on Windows and on Android."
+   ],
+   [
+    "Does it track vehicles by GPS?",
+    "No. It records trips, fuel and costs. Keep your tracker for live location, and add the tracker renewal date to get a reminder."
+   ],
+   [
+    "Does it need the internet?",
+    "No. It runs offline in your browser, on Windows and on Android, and your records stay on your own device. You only need a connection to download it or activate Pro."
+   ],
+   [
+    "Can I move my data or keep a safe copy?",
+    "Yes. Settings has a one-click backup file you can keep on a USB drive or cloud folder and restore on any computer or phone. Lists also import from CSV or Excel."
+   ],
+   [
+    "Which languages does it support?",
+    "17: English, Arabic, Urdu, Hindi, Bengali, Chinese, Spanish, French, Portuguese, Russian, German, Turkish, Indonesian, Japanese, Korean, Swahili and Vietnamese, with right-to-left screens for Arabic and Urdu and any currency symbol. Printed documents are in English."
+   ]
+  ],
+  "category": "Transport"
+ },
+ {
+  "kind": "software",
+  "folder": "gym_manager",
+  "slug": "gym-fitness-manager",
+  "name": "Gym & Fitness Manager by zastech",
+  "title": "Members, renewals, check-ins and payment receipts for gyms and fitness clubs",
+  "lead": "Members and plans, renewals that extend the expiry date automatically, daily check-ins, trainers, payment receipts and a list of who is due this week. For gyms, fitness clubs, yoga and martial arts studios and ladies-only gyms. Works offline in your browser, on Windows and on Android.",
+  "features": [
+   [
+    "Members and plans",
+    "Monthly, quarterly or yearly plans; every member shows the date their membership ends."
+   ],
+   [
+    "One-tap renewal",
+    "Renew from the member screen: the payment is recorded and the expiry date moves forward."
+   ],
+   [
+    "Renewals due",
+    "See who expires this week and who has already expired, ready to call."
+   ],
+   [
+    "Check-ins",
+    "Record daily attendance and spot members who have stopped coming."
+   ],
+   [
+    "Trainers",
+    "Assign trainers and see how many active members each one has."
+   ],
+   [
+    "Receipts",
+    "Print or share a payment receipt with the plan and period covered."
+   ]
+  ],
+  "faq": [
+   [
+    "Who is it for?",
+    "Gyms, fitness clubs, yoga and pilates studios, martial arts academies, swimming clubs and ladies-only gyms."
+   ],
+   [
+    "What is free and what is in Pro?",
+    "The free version has every feature for up to 30 members. Pro removes the limit, takes the zastech line off receipts, and adds CSV exports."
+   ],
+   [
+    "Does renewing early lose days?",
+    "No. An early renewal extends from the current expiry date, so the member keeps the days they paid for."
+   ],
+   [
+    "Can I freeze a membership?",
+    "Yes. Mark the member as frozen while they are away; frozen members are not counted as expired."
+   ],
+   [
+    "What does Pro cost?",
+    "Pro is a one-time payment of $49, with no subscription. One license works in one browser, on one Windows PC and on one Android device."
+   ],
+   [
+    "Does it need the internet?",
+    "No. It runs offline in your browser, on Windows and on Android, and your records stay on your own device. You only need a connection to download it or activate Pro."
+   ],
+   [
+    "Can I move my data or keep a safe copy?",
+    "Yes. Settings has a one-click backup file you can keep on a USB drive or cloud folder and restore on any computer or phone. Lists also import from CSV or Excel."
+   ],
+   [
+    "Which languages does it support?",
+    "17: English, Arabic, Urdu, Hindi, Bengali, Chinese, Spanish, French, Portuguese, Russian, German, Turkish, Indonesian, Japanese, Korean, Swahili and Vietnamese, with right-to-left screens for Arabic and Urdu and any currency symbol. Printed documents are in English."
+   ]
+  ],
+  "category": "Fitness"
+ },
+ {
+  "kind": "software",
+  "folder": "hotel_manager",
+  "slug": "hotel-guesthouse-manager",
+  "name": "Hotel Manager by zastech",
+  "title": "Bookings, check-in, folios and occupancy for hotels and guesthouses",
+  "lead": "Rooms, bookings with double-booking protection, check-in and check-out, guest folios with extra charges and payments, arrivals, departures, occupancy and revenue by channel. For small hotels, guesthouses, motels, hostels and serviced apartments. Works offline in your browser, on Windows and on Android.",
+  "features": [
+   [
+    "No double bookings",
+    "A room cannot be booked twice for the same nights; you are told which booking is in the way."
+   ],
+   [
+    "Front desk view",
+    "Arrivals, departures and guests in house on the dashboard, with today's occupancy."
+   ],
+   [
+    "Guest folio",
+    "Room nights, tax, discounts, food, laundry and other extras with payments and balance on one invoice."
+   ],
+   [
+    "Availability grid",
+    "Every room for the next 14 days: free, reserved or occupied."
+   ],
+   [
+    "Booking channels",
+    "Track Walk-in, Booking.com, Airbnb, Expedia and agents, with revenue and average rate per channel."
+   ],
+   [
+    "Guest records",
+    "Guest history, ID or passport, nationality and preferences, plus a printable registration card."
+   ]
+  ],
+  "faq": [
+   [
+    "Who is it for?",
+    "Small hotels, guesthouses, motels, hostels, resorts and serviced apartments with up to a few hundred rooms."
+   ],
+   [
+    "What is free and what is in Pro?",
+    "The free version has every feature for up to 5 rooms. Pro removes the limit, takes the zastech line off folios and invoices, and adds CSV exports."
+   ],
+   [
+    "What does Pro cost?",
+    "Pro is a one-time payment of $79, with no subscription. One license works in the browser, on Windows and on Android."
+   ],
+   [
+    "Does it connect to Booking.com or Airbnb?",
+    "Not automatically. Enter OTA bookings with their source, and the reports show revenue per channel."
+   ],
+   [
+    "Does it need the internet?",
+    "No. It runs offline in your browser, on Windows and on Android, and your records stay on your own device. You only need a connection to download it or activate Pro."
+   ],
+   [
+    "Can I move my data or keep a safe copy?",
+    "Yes. Settings has a one-click backup file you can keep on a USB drive or cloud folder and restore on any computer or phone. Lists also import from CSV or Excel."
+   ],
+   [
+    "Which languages does it support?",
+    "17: English, Arabic, Urdu, Hindi, Bengali, Chinese, Spanish, French, Portuguese, Russian, German, Turkish, Indonesian, Japanese, Korean, Swahili and Vietnamese, with right-to-left screens for Arabic and Urdu and any currency symbol. Printed documents are in English."
+   ]
+  ],
+  "category": "Hospitality"
+ },
+ {
+  "kind": "software",
+  "folder": "hr_attendance",
+  "slug": "hr-attendance-manager",
+  "name": "HR & Attendance Manager by zastech",
+  "title": "Attendance, leave, overtime, advances and payroll for any business",
+  "lead": "Employee records, daily attendance with late marks, leave requests and balances, overtime, salary advances, a monthly payroll sheet and payslips. For factories, offices, shops, schools and clinics with 5 to 500 staff. Works offline in your browser, on Windows and on Android.",
+  "features": [
+   [
+    "Daily attendance in seconds",
+    "Mark everyone present with one tap, then change the few who are absent, late or on leave."
+   ],
+   [
+    "Late marks",
+    "Set each shift start and grace minutes; late check-ins are flagged and counted for the month."
+   ],
+   [
+    "Leave requests",
+    "Request, approve or reject leave; approved leave appears on the attendance sheet and comes off the balance."
+   ],
+   [
+    "Overtime and advances",
+    "Record overtime hours and salary advances; both flow into the payroll."
+   ],
+   [
+    "Payroll sheet",
+    "Paid days, salary earned, overtime pay, advances and net pay for every employee, this month and last."
+   ],
+   [
+    "Payslips",
+    "Print a payslip for each employee with attendance and pay details."
+   ]
+  ],
+  "faq": [
+   [
+    "Who is it for?",
+    "Any business with staff: factories, offices, shops, restaurants, schools, clinics, security and cleaning companies."
+   ],
+   [
+    "What is free and what is in Pro?",
+    "The free version has every feature for up to 10 employees. Pro removes the limit, takes the zastech line off payslips, and adds CSV exports."
+   ],
+   [
+    "What does Pro cost?",
+    "Pro is a one-time payment of $79, with no subscription. One license works in the browser, on Windows and on Android."
+   ],
+   [
+    "Does it calculate income tax?",
+    "No. It calculates gross pay for paid days, overtime and advance deductions. Tax rules differ by country, so add tax in your accounting or payroll system."
+   ],
+   [
+    "Does it need the internet?",
+    "No. It runs offline in your browser, on Windows and on Android, and your records stay on your own device. You only need a connection to download it or activate Pro."
+   ],
+   [
+    "Can I move my data or keep a safe copy?",
+    "Yes. Settings has a one-click backup file you can keep on a USB drive or cloud folder and restore on any computer or phone. Lists also import from CSV or Excel."
+   ],
+   [
+    "Which languages does it support?",
+    "17: English, Arabic, Urdu, Hindi, Bengali, Chinese, Spanish, French, Portuguese, Russian, German, Turkish, Indonesian, Japanese, Korean, Swahili and Vietnamese, with right-to-left screens for Arabic and Urdu and any currency symbol. Printed documents are in English."
+   ]
+  ],
+  "category": "HR"
+ },
+ {
+  "kind": "software",
+  "folder": "installment_manager",
+  "slug": "installment-manager",
+  "name": "Installment Manager by zastech",
+  "title": "Installment sales, collections and recovery for dealers and shops",
+  "lead": "Installment plans, payment schedules, receipts, overdue lists, guarantors and recovery agents in one system. For motorcycle, mobile, electronics, appliance, furniture and car dealers who sell on installments. Works offline in your browser, on Windows and on Android.",
+  "features": [
+   [
+    "Automatic schedules",
+    "Enter price, down payment and number of installments; weekly, monthly or quarterly schedules are made for you."
+   ],
+   [
+    "Payments applied correctly",
+    "Every payment settles the oldest installment first, so balances, overdue amounts and next due dates are always right."
+   ],
+   [
+    "Overdue follow-up",
+    "See who is late and by how many days, with the guarantor to call and a one-tap WhatsApp reminder."
+   ],
+   [
+    "Recovery agents",
+    "Record who collected each payment and see collections per agent for the month."
+   ],
+   [
+    "Receipts and statements",
+    "Print a receipt for every payment and a full account statement with schedule and payments."
+   ],
+   [
+    "Aging and cash reports",
+    "Overdue by age (30/60/90+ days), monthly collections and every account balance, ready to print or export."
+   ]
+  ],
+  "faq": [
+   [
+    "Who is it for?",
+    "Shops and dealers who sell on installments: motorcycles, mobiles, electronics, home appliances, furniture, solar systems and cars, and small leasing businesses."
+   ],
+   [
+    "What is free and what is in Pro?",
+    "The free version has every feature for up to 15 accounts. Pro removes the limit, takes the zastech line off receipts and statements, and adds CSV exports."
+   ],
+   [
+    "What does Pro cost?",
+    "Pro is a one-time payment of $79, with no subscription. One license works in the browser, on Windows and on Android."
+   ],
+   [
+    "Can I send payment reminders?",
+    "Yes. Each account has a WhatsApp reminder button that opens a ready message with the overdue or next amount and due date."
+   ],
+   [
+    "Does it need the internet?",
+    "No. It runs offline in your browser, on Windows and on Android, and your records stay on your own device. You only need a connection to download it or activate Pro."
+   ],
+   [
+    "Can I move my data or keep a safe copy?",
+    "Yes. Settings has a one-click backup file you can keep on a USB drive or cloud folder and restore on any computer or phone. Lists also import from CSV or Excel."
+   ],
+   [
+    "Which languages does it support?",
+    "17: English, Arabic, Urdu, Hindi, Bengali, Chinese, Spanish, French, Portuguese, Russian, German, Turkish, Indonesian, Japanese, Korean, Swahili and Vietnamese, with right-to-left screens for Arabic and Urdu and any currency symbol. Printed documents are in English."
+   ]
+  ],
+  "category": "Finance"
+ },
+ {
+  "kind": "tool",
+  "folder": "inventory_planner",
+  "slug": "inventory-abc-planner",
+  "name": "Inventory ABC Planner",
+  "title": "Know what to reorder, what to push and what ties up cash",
+  "lead": "Load your sales history (and optionally current stock). Items get an ABC/XYZ class, safety stock and a reorder point from real demand, and are flagged for stock-out risk, reorder or overstock.",
+  "highlights": [
+   "ABC/XYZ classes",
+   "Safety stock and reorder points",
+   "Cash tied in overstock"
+  ],
+  "features": [
+   [
+    "ABC analysis",
+    "Items ranked by revenue: A is the top 80%."
+   ],
+   [
+    "XYZ analysis",
+    "How steady each item's demand is."
+   ],
+   [
+    "Safety stock",
+    "From demand variability, lead time and your service level."
+   ],
+   [
+    "Reorder alerts",
+    "Items at or below their reorder point."
+   ],
+   [
+    "Overstock",
+    "Slow C items with months of cover and the cash they hold."
+   ],
+   [
+    "Purchase list",
+    "Export what to order today."
+   ]
+  ],
+  "steps": [
+   [
+    "Export sales",
+    "Sales lines with date, SKU and quantity from your POS or ERP."
+   ],
+   [
+    "Add stock (optional)",
+    "On hand, lead time and cost per SKU."
+   ],
+   [
+    "Order smarter",
+    "Reorder what is flagged and discount what is overstocked."
+   ]
+  ],
+  "free": [
+   "Run every check and see all results on screen, free",
+   "3 free Pro uses: printable reports and purchase lists",
+   "No signup, no card"
+  ],
+  "pro": [
+   "Unlimited CSV exports and printable reports",
+   "One license for browser, Windows and Android",
+   "Works offline, checks the license every few days"
+  ],
+  "faq": [
+   [
+    "How much sales history is needed?",
+    "At least three months; six to twelve gives better safety stock."
+   ],
+   [
+    "Which service level should I choose?",
+    "95% suits most items; use 98–99% for critical A items."
+   ],
+   [
+    "Is my data uploaded?",
+    "No. It is calculated on your device."
+   ],
+   [
+    "Does it work for restaurants or pharmacies?",
+    "Yes, for any item sold in units with a lead time to restock."
+   ],
+   [
+    "What if I do not have lead times?",
+    "A default lead time is used for every item; change it in the options."
+   ]
+  ],
+  "category": "Data and documents"
+ },
+ {
+  "kind": "tool",
+  "folder": "journal_tester",
+  "slug": "journal-entry-tester",
+  "name": "Journal Entry Tester",
+  "title": "Find the journal entries an auditor would question",
+  "lead": "Load a general ledger export and every entry is tested for the red flags auditors look for: round amounts, entries just under approval limits, weekend postings, sensitive wording, duplicates, outliers and Benford's law.",
+  "highlights": [
+   "Benford's law test",
+   "8 risk signals per entry",
+   "Printable audit report"
+  ],
+  "features": [
+   [
+    "Benford's law",
+    "First-digit test with mean absolute deviation and a conformity verdict."
+   ],
+   [
+    "Approval limits",
+    "Entries just under your approval threshold are flagged."
+   ],
+   [
+    "Weekend postings",
+    "Entries posted on Saturdays and Sundays stand out."
+   ],
+   [
+    "Sensitive wording",
+    "Plug, adjustment, correction, suspense and write-off entries are caught."
+   ],
+   [
+    "Duplicates",
+    "Same account, amount and description posted twice."
+   ],
+   [
+    "Risk ranking",
+    "Entries with several signals come first, so you test the riskiest."
+   ]
+  ],
+  "steps": [
+   [
+    "Export the ledger",
+    "From QuickBooks, Xero, SAP, Tally or Excel, export journal lines as CSV or XLSX."
+   ],
+   [
+    "Map the columns",
+    "Amount, date, account, description and user are picked automatically."
+   ],
+   [
+    "Review and export",
+    "Work through the ranked list and print the report for your working papers."
+   ]
+  ],
+  "free": [
+   "Run every check and see all results on screen, free",
+   "3 free Pro uses: printable reports and CSV exports",
+   "No signup, no card"
+  ],
+  "pro": [
+   "Unlimited CSV exports and printable reports",
+   "One license for browser, Windows and Android",
+   "Works offline, checks the license every few days"
+  ],
+  "faq": [
+   [
+    "Which accounting systems does it work with?",
+    "Any that can export journal lines to CSV or Excel: QuickBooks, Xero, Sage, SAP, Oracle, Tally, Zoho Books and more."
+   ],
+   [
+    "Is the ledger uploaded anywhere?",
+    "No. The file is read on your device in the browser, on Windows or on Android."
+   ],
+   [
+    "How many entries can it test?",
+    "Hundreds of thousands of rows; it is limited only by your device memory."
+   ],
+   [
+    "What does the Benford test need?",
+    "At least 100 non-zero amounts. Below that the test is shown as not applicable."
+   ],
+   [
+    "Is this a replacement for an audit?",
+    "No. It finds entries worth testing; you still review them against the source documents."
+   ]
+  ],
+  "category": "Finance"
+ },
+ {
+  "kind": "software",
+  "folder": "lab_manager",
+  "slug": "diagnostic-lab-manager",
+  "name": "Lab Manager by zastech",
+  "title": "Orders, results, reports and billing for diagnostic labs",
+  "lead": "Patient registration, test orders, results checked against normal ranges, printed lab reports, billing and doctor referral commissions. For pathology labs, collection centres and hospital labs. Works offline in your browser, on Windows and on Android.",
+  "features": [
+   [
+    "Test catalogue",
+    "Your tests with departments, sample type, unit, normal range and price, set up once."
+   ],
+   [
+    "Fast orders",
+    "Register a patient, add tests and print the bill in under a minute."
+   ],
+   [
+    "Results with flags",
+    "Enter results for the whole order on one screen; values outside the normal range are marked HIGH or LOW."
+   ],
+   [
+    "Professional reports",
+    "Branded lab reports grouped by department, with your name, address and signature lines."
+   ],
+   [
+    "Doctor commissions",
+    "Referral commission per doctor, worked out from the orders they sent."
+   ],
+   [
+    "Daily collection",
+    "Orders, billing, money received and unpaid bills per day, plus revenue by test."
+   ]
+  ],
+  "faq": [
+   [
+    "Who is it for?",
+    "Pathology and diagnostic labs, sample collection centres, and small hospital or clinic labs."
+   ],
+   [
+    "What is free and what is in Pro?",
+    "The free version has every feature for up to 30 orders. Pro removes the limit, takes the zastech line off reports and bills, and adds CSV exports."
+   ],
+   [
+    "What does Pro cost?",
+    "Pro is a one-time payment of $79, with no subscription. One license works in the browser, on Windows and on Android."
+   ],
+   [
+    "Can patients get their report on WhatsApp?",
+    "Each order has a WhatsApp button that tells the patient their report is ready. You can also save the report as a PDF and share it."
+   ],
+   [
+    "Does it need the internet?",
+    "No. It runs offline in your browser, on Windows and on Android, and your records stay on your own device. You only need a connection to download it or activate Pro."
+   ],
+   [
+    "Can I move my data or keep a safe copy?",
+    "Yes. Settings has a one-click backup file you can keep on a USB drive or cloud folder and restore on any computer or phone. Lists also import from CSV or Excel."
+   ],
+   [
+    "Which languages does it support?",
+    "17: English, Arabic, Urdu, Hindi, Bengali, Chinese, Spanish, French, Portuguese, Russian, German, Turkish, Indonesian, Japanese, Korean, Swahili and Vietnamese, with right-to-left screens for Arabic and Urdu and any currency symbol. Printed documents are in English."
+   ]
+  ],
+  "category": "Healthcare"
+ },
+ {
+  "kind": "software",
+  "folder": "manufacturing_manager",
+  "slug": "manufacturing-production-manager",
+  "name": "Manufacturing Manager by zastech",
+  "title": "BOM, production orders and true unit cost for small factories",
+  "lead": "Bills of materials, production orders, raw material stock, wastage, batch numbers, purchases, dispatches and the true cost of every unit. For food, bakery, garments, furniture, chemicals, plastics and packaging units. Works offline in your browser, on Windows and on Android.",
+  "features": [
+   [
+    "Bills of materials",
+    "The recipe for each product: materials per unit and wastage, with a live cost sheet."
+   ],
+   [
+    "Production orders",
+    "Plan, start and complete production; materials are deducted and finished stock added automatically."
+   ],
+   [
+    "Material shortages",
+    "Before you start, see which materials are short for every open order and what it costs to buy them."
+   ],
+   [
+    "Batch numbers",
+    "Every completed order and dispatch carries a batch or lot number for traceability."
+   ],
+   [
+    "True unit cost",
+    "Material, wastage, labour and overhead per unit, with margin against your selling price."
+   ],
+   [
+    "Stock and valuation",
+    "Raw material and finished goods stock at average cost, reorder alerts and a production log."
+   ]
+  ],
+  "faq": [
+   [
+    "Who is it for?",
+    "Small and medium factories: food and bakery, garments, furniture, chemicals and cleaning products, cosmetics, plastics and packaging."
+   ],
+   [
+    "What is free and what is in Pro?",
+    "The free version has every feature for up to 5 products. Pro removes the limit, takes the zastech line off documents, and adds CSV exports."
+   ],
+   [
+    "What does Pro cost?",
+    "Pro is a one-time payment of $79, with no subscription. One license works in the browser, on Windows and on Android."
+   ],
+   [
+    "How is the unit cost worked out?",
+    "From the bill of materials: each material per unit, plus wastage, at its average purchase cost, plus your labour and overhead per unit."
+   ],
+   [
+    "Does it need the internet?",
+    "No. It runs offline in your browser, on Windows and on Android, and your records stay on your own device. You only need a connection to download it or activate Pro."
+   ],
+   [
+    "Can I move my data or keep a safe copy?",
+    "Yes. Settings has a one-click backup file you can keep on a USB drive or cloud folder and restore on any computer or phone. Lists also import from CSV or Excel."
+   ],
+   [
+    "Which languages does it support?",
+    "17: English, Arabic, Urdu, Hindi, Bengali, Chinese, Spanish, French, Portuguese, Russian, German, Turkish, Indonesian, Japanese, Korean, Swahili and Vietnamese, with right-to-left screens for Arabic and Urdu and any currency symbol. Printed documents are in English."
+   ]
+  ],
+  "category": "Manufacturing"
+ },
+ {
+  "kind": "tool",
+  "folder": "payroll_checker",
+  "slug": "payroll-change-checker",
+  "name": "Payroll Change Checker",
+  "title": "Check this payroll against the last one before you pay",
+  "lead": "Load last period's and this period's payroll. New and departed employees, unusual pay changes, changed bank accounts and bank accounts shared by two employees are listed for review before the money goes out.",
+  "highlights": [
+   "Ghost employee check",
+   "Bank account changes",
+   "Pay change threshold"
+  ],
+  "features": [
+   [
+    "New starters",
+    "Everyone added since last period."
+   ],
+   [
+    "Leavers",
+    "Everyone no longer on payroll."
+   ],
+   [
+    "Pay changes",
+    "Gross pay changes over your threshold, up or down."
+   ],
+   [
+    "Bank changes",
+    "Changed bank accounts, the most common payroll fraud."
+   ],
+   [
+    "Shared accounts",
+    "Two employees paid into one account."
+   ],
+   [
+    "Approval pack",
+    "Print the change report for sign-off."
+   ]
+  ],
+  "steps": [
+   [
+    "Export two payrolls",
+    "Export last period's and this period's payroll register."
+   ],
+   [
+    "Pick the columns",
+    "Employee ID, gross pay and bank account are found for you."
+   ],
+   [
+    "Approve with confidence",
+    "Review each change, print the report and sign off."
+   ]
+  ],
+  "free": [
+   "Run every check and see all results on screen, free",
+   "3 free Pro uses: printable change reports and CSV exports",
+   "No signup, no card"
+  ],
+  "pro": [
+   "Unlimited CSV exports and printable reports",
+   "One license for browser, Windows and Android",
+   "Works offline, checks the license every few days"
+  ],
+  "faq": [
+   [
+    "Which payroll systems does it support?",
+    "Any that export CSV or Excel registers: ADP, Gusto, Paychex, Sage, Xero, QuickBooks or your own sheet."
+   ],
+   [
+    "Is salary data uploaded?",
+    "No. Payroll files stay on your device."
+   ],
+   [
+    "Do both files need the same columns?",
+    "Yes, the same column names for employee ID, gross pay and bank account."
+   ],
+   [
+    "What threshold should I use?",
+    "10% catches most errors; lower it for tighter control."
+   ],
+   [
+    "Can it handle hundreds of employees?",
+    "Yes, thousands."
+   ]
+  ],
+  "category": "Finance"
+ },
+ {
+  "kind": "tool",
+  "folder": "pii_scanner",
+  "slug": "pii-scanner",
+  "name": "PII Scanner",
+  "title": "Find personal data hiding in your spreadsheets",
+  "lead": "Load any CSV or Excel file before you share, upload or archive it. Card numbers, IBANs, national IDs, social security numbers, emails, phone numbers, dates of birth and IP addresses are found in every column, including free-text notes.",
+  "highlights": [
+   "Checksum-verified cards and IBANs",
+   "Scans free-text notes",
+   "Values masked"
+  ],
+  "features": [
+   [
+    "Card numbers",
+    "Luhn-checked, so random digit runs are not reported."
+   ],
+   [
+    "IBANs",
+    "Validated with the IBAN checksum."
+   ],
+   [
+    "National IDs",
+    "SSN, CNIC, passport and date-of-birth patterns."
+   ],
+   [
+    "Contact details",
+    "Emails and phone numbers in any column."
+   ],
+   [
+    "Hidden spots",
+    "Finds data typed into notes and comments."
+   ],
+   [
+    "Masked results",
+    "Matches are shown masked, so the report is safe to share."
+   ]
+  ],
+  "steps": [
+   [
+    "Load the file",
+    "The export you are about to share or upload."
+   ],
+   [
+    "Scan",
+    "Every cell is checked against verified patterns."
+   ],
+   [
+    "Clean it",
+    "Remove or mask the flagged columns, then share."
+   ]
+  ],
+  "free": [
+   "Run every check and see all results on screen, free",
+   "3 free Pro uses: printable reports and CSV exports",
+   "No signup, no card"
+  ],
+  "pro": [
+   "Unlimited CSV exports and printable reports",
+   "One license for browser, Windows and Android",
+   "Works offline, checks the license every few days"
+  ],
+  "faq": [
+   [
+    "Is the file uploaded to scan it?",
+    "No. Scanning happens on your device, which is the point: the data never leaves it."
+   ],
+   [
+    "How are false alarms avoided?",
+    "Card numbers are Luhn-checked and IBANs checksum-validated; phone numbers need 10+ digits."
+   ],
+   [
+    "Which countries' IDs are covered?",
+    "US SSN and Pakistani CNIC today, plus passport and date-of-birth patterns; more are added over time."
+   ],
+   [
+    "Does it remove the data?",
+    "It finds and lists it; you decide what to delete or mask."
+   ],
+   [
+    "Can I scan many files?",
+    "One at a time, as often as you like."
+   ]
+  ],
+  "category": "Data and documents"
+ },
+ {
+  "kind": "software",
+  "folder": "property_developer",
+  "slug": "real-estate-developer-manager",
+  "name": "Real Estate Developer Manager by zastech",
+  "title": "Plot, flat and shop sales on installments for developers",
+  "lead": "Project inventory, bookings with payment plans, receipts, ownership transfers, allotment letters and dealer commissions. For housing societies, builders and developers selling plots, flats, shops and files on installments. Works offline in your browser, on Windows and on Android.",
+  "features": [
+   [
+    "Inventory per project",
+    "Plots, flats, shops and offices with size, block and price; available, booked and sold at a glance."
+   ],
+   [
+    "Bookings and payment plans",
+    "Down payment plus monthly, quarterly or half-yearly installments, with the full schedule made for you."
+   ],
+   [
+    "Receipts and statements",
+    "Receipt vouchers for every payment and a statement of account per booking."
+   ],
+   [
+    "Transfers",
+    "Transfer a booking to a new owner with the date and fee, and keep the full transfer history."
+   ],
+   [
+    "Allotment letters",
+    "Print allotment letters with the allottee, unit details, price and terms."
+   ],
+   [
+    "Recovery and dealers",
+    "Overdue by age, monthly receipts and commission per dealer."
+   ]
+  ],
+  "faq": [
+   [
+    "Who is it for?",
+    "Housing societies, builders and real estate developers who sell plots, flats, shops or files on installments, and their sales and recovery offices."
+   ],
+   [
+    "What is free and what is in Pro?",
+    "The free version has every feature for up to 10 bookings. Pro removes the limit, takes the zastech line off letters and receipts, and adds CSV exports."
+   ],
+   [
+    "What does Pro cost?",
+    "Pro is a one-time payment of $149, with no subscription. One license works in the browser, on Windows and on Android."
+   ],
+   [
+    "Can it handle files and transfers?",
+    "Yes. Add the unit type \"File\", and record each transfer to a new owner with the date and fee. The booking keeps its full history."
+   ],
+   [
+    "Does it need the internet?",
+    "No. It runs offline in your browser, on Windows and on Android, and your records stay on your own device. You only need a connection to download it or activate Pro."
+   ],
+   [
+    "Can I move my data or keep a safe copy?",
+    "Yes. Settings has a one-click backup file you can keep on a USB drive or cloud folder and restore on any computer or phone. Lists also import from CSV or Excel."
+   ],
+   [
+    "Which languages does it support?",
+    "17: English, Arabic, Urdu, Hindi, Bengali, Chinese, Spanish, French, Portuguese, Russian, German, Turkish, Indonesian, Japanese, Korean, Swahili and Vietnamese, with right-to-left screens for Arabic and Urdu and any currency symbol. Printed documents are in English."
+   ]
+  ],
+  "category": "Real estate"
+ },
+ {
+  "kind": "tool",
+  "folder": "recurring_charges",
+  "slug": "recurring-charges-finder",
+  "name": "Recurring Charges Finder",
+  "title": "Every subscription you pay for, and what it costs a year",
+  "lead": "Load a card or bank statement export. Subscriptions and regular bills are found automatically, with their yearly cost, next expected date, price increases and double charges.",
+  "highlights": [
+   "Price increases spotted",
+   "Double charges caught",
+   "Yearly cost per service"
+  ],
+  "features": [
+   [
+    "Auto-detected",
+    "Weekly, monthly, quarterly and yearly charges found from dates."
+   ],
+   [
+    "Yearly cost",
+    "What each subscription really costs per year."
+   ],
+   [
+    "Price rises",
+    "Charges that crept up since the first payment."
+   ],
+   [
+    "Double charges",
+    "The same charge twice within three days."
+   ],
+   [
+    "Next charge",
+    "When each one is expected next."
+   ],
+   [
+    "Clean names",
+    "Card numbers and codes stripped so services group together."
+   ]
+  ],
+  "steps": [
+   [
+    "Export transactions",
+    "Download a card or bank statement as CSV or Excel."
+   ],
+   [
+    "Check the columns",
+    "Date, description and amount are detected."
+   ],
+   [
+    "Cancel and dispute",
+    "Cancel what you do not use and dispute double charges."
+   ]
+  ],
+  "free": [
+   "Run every check and see all results on screen, free",
+   "3 free Pro uses: printable reports and CSV exports",
+   "No signup, no card"
+  ],
+  "pro": [
+   "Unlimited CSV exports and printable reports",
+   "One license for browser, Windows and Android",
+   "Works offline, checks the license every few days"
+  ],
+  "faq": [
+   [
+    "Do I need to connect my bank?",
+    "No. Download a statement and load the file; nothing connects to your bank."
+   ],
+   [
+    "How much history is best?",
+    "Three months or more finds monthly charges; a year finds annual ones."
+   ],
+   [
+    "Is my statement uploaded?",
+    "No. It is read on your device."
+   ],
+   [
+    "Does it work for company cards?",
+    "Yes. Finance teams use it to audit SaaS spend across company cards."
+   ],
+   [
+    "Why is a subscription missing?",
+    "It needs at least two charges at a steady interval to be detected."
+   ]
+  ],
+  "category": "Finance"
+ },
+ {
+  "kind": "software",
+  "folder": "rental_manager",
+  "slug": "rental-property-manager",
+  "name": "Rental Property Manager by zastech",
+  "title": "Tenants, monthly rent, arrears and rent receipts for landlords and agents",
+  "lead": "Properties and units, tenants and leases, monthly rent with arrears worked out for you, rent receipts and statements, security deposits, lease end alerts, expenses and net income per property. For landlords, property managers and rental agents. Works offline in your browser, on Windows and on Android.",
+  "features": [
+   [
+    "Units and tenants",
+    "Flats, houses, shops and offices with the tenant, rent and lease dates of each."
+   ],
+   [
+    "Arrears worked out",
+    "Rent due from the lease start is compared with rent received, so every balance is exact."
+   ],
+   [
+    "Rent receipts",
+    "Print or share a receipt for every payment, with the balance after it."
+   ],
+   [
+    "Rent statements",
+    "A full payment history for any tenant, ready to send."
+   ],
+   [
+    "Lease alerts",
+    "Leases ending in the next 30 days, so you renew or re-let in time."
+   ],
+   [
+    "Income per property",
+    "Rent received minus repairs, taxes and fees for each building."
+   ]
+  ],
+  "faq": [
+   [
+    "Who is it for?",
+    "Individual landlords, families with several rented properties, property managers and rental agents."
+   ],
+   [
+    "What is free and what is in Pro?",
+    "The free version has every feature for up to 5 units. Pro removes the limit, takes the zastech line off receipts and statements, and adds CSV exports."
+   ],
+   [
+    "How are arrears calculated?",
+    "Each month from the lease start up to this month is due on your chosen due day. Rent received is subtracted, so a part payment leaves the correct balance."
+   ],
+   [
+    "Does it track security deposits?",
+    "Yes. The deposit held is recorded per tenant, and the refund is noted when they move out."
+   ],
+   [
+    "What does Pro cost?",
+    "Pro is a one-time payment of $49, with no subscription. One license works in one browser, on one Windows PC and on one Android device."
+   ],
+   [
+    "Does it need the internet?",
+    "No. It runs offline in your browser, on Windows and on Android, and your records stay on your own device. You only need a connection to download it or activate Pro."
+   ],
+   [
+    "Can I move my data or keep a safe copy?",
+    "Yes. Settings has a one-click backup file you can keep on a USB drive or cloud folder and restore on any computer or phone. Lists also import from CSV or Excel."
+   ],
+   [
+    "Which languages does it support?",
+    "17: English, Arabic, Urdu, Hindi, Bengali, Chinese, Spanish, French, Portuguese, Russian, German, Turkish, Indonesian, Japanese, Korean, Swahili and Vietnamese, with right-to-left screens for Arabic and Urdu and any currency symbol. Printed documents are in English."
+   ]
+  ],
+  "category": "Real estate"
+ },
+ {
+  "kind": "tool",
+  "folder": "rfm_segmenter",
+  "slug": "customer-rfm-segmenter",
+  "name": "Customer RFM Segmenter",
+  "title": "Know which customers to reward, win back or let go",
+  "lead": "Load an orders export from Shopify, WooCommerce, your POS or CRM. Every customer is scored on recency, frequency and spend, placed in a segment (Champions, At risk, Hibernating…) and given a suggested action.",
+  "highlights": [
+   "8 segments with actions",
+   "Export lists for email",
+   "Repeat rate and top-20%"
+  ],
+  "features": [
+   [
+    "RFM scores",
+    "Recency, frequency and monetary scores from 1 to 5."
+   ],
+   [
+    "Segments",
+    "Champions, Loyal, At risk, Can't lose them and more."
+   ],
+   [
+    "Actions",
+    "A suggested campaign for every segment."
+   ],
+   [
+    "Revenue share",
+    "How much each segment is worth."
+   ],
+   [
+    "Repeat rate",
+    "Share of customers who came back."
+   ],
+   [
+    "Ready to send",
+    "Export a segment and import it into your email tool."
+   ]
+  ],
+  "steps": [
+   [
+    "Export orders",
+    "From Shopify, WooCommerce, Square, your POS or CRM."
+   ],
+   [
+    "Check the columns",
+    "Customer, order date and total are detected."
+   ],
+   [
+    "Run campaigns",
+    "Export each segment into your email or ads tool."
+   ]
+  ],
+  "free": [
+   "Run every check and see all results on screen, free",
+   "3 free Pro uses: printable reports and segment CSVs",
+   "No signup, no card"
+  ],
+  "pro": [
+   "Unlimited CSV exports and printable reports",
+   "One license for browser, Windows and Android",
+   "Works offline, checks the license every few days"
+  ],
+  "faq": [
+   [
+    "Which stores does it work with?",
+    "Any that export orders to CSV: Shopify, WooCommerce, Square, Etsy, Daraz, POS systems and CRMs."
+   ],
+   [
+    "Is customer data uploaded?",
+    "No. It is processed on your device."
+   ],
+   [
+    "How are scores calculated?",
+    "Customers are ranked into fifths for each of recency, frequency and spend."
+   ],
+   [
+    "What counts as a customer?",
+    "Whatever identifies them in your export, usually email or customer ID."
+   ],
+   [
+    "How often should I run it?",
+    "Monthly, before planning campaigns."
+   ]
+  ],
+  "category": "Data and documents"
+ },
+ {
+  "kind": "tool",
+  "folder": "saas_metrics",
+  "slug": "saas-metrics",
+  "name": "SaaS Metrics",
+  "title": "MRR, churn and cohorts from your payments export",
+  "lead": "Load a payments export from Stripe, Paddle, PayPal or your billing system. MRR and ARR, new, expansion, contraction and churned revenue, ARPA and cohort retention are calculated without connecting any account.",
+  "highlights": [
+   "No account connection",
+   "Yearly plans spread correctly",
+   "Cohort retention"
+  ],
+  "features": [
+   [
+    "MRR and ARR",
+    "Monthly recurring revenue by month, yearly plans spread over 12 months."
+   ],
+   [
+    "MRR movement",
+    "New, expansion, contraction and churned MRR each month."
+   ],
+   [
+    "Revenue churn",
+    "Average monthly revenue lost to cancellations and downgrades."
+   ],
+   [
+    "Cohorts",
+    "Share of each signup month still paying after 1 to 6 months."
+   ],
+   [
+    "ARPA",
+    "Average revenue per active account."
+   ],
+   [
+    "Who left",
+    "Customers who stopped paying last month."
+   ]
+  ],
+  "steps": [
+   [
+    "Export payments",
+    "From Stripe, Paddle, PayPal, Chargebee or your billing tool."
+   ],
+   [
+    "Map the columns",
+    "Customer, date, amount and interval are detected."
+   ],
+   [
+    "Share the numbers",
+    "Print the report for investors or your board."
+   ]
+  ],
+  "free": [
+   "Run every check and see all results on screen, free",
+   "3 free Pro uses: printable reports and CSV exports",
+   "No signup, no card"
+  ],
+  "pro": [
+   "Unlimited CSV exports and printable reports",
+   "One license for browser, Windows and Android",
+   "Works offline, checks the license every few days"
+  ],
+  "faq": [
+   [
+    "Do I need to connect Stripe?",
+    "No. Export payments as CSV and load the file; nothing connects to your account."
+   ],
+   [
+    "How are annual plans handled?",
+    "Rows marked yearly or annual are spread over 12 months of MRR."
+   ],
+   [
+    "Is my revenue data uploaded?",
+    "No. It is calculated on your device."
+   ],
+   [
+    "Why do my numbers differ from my billing tool?",
+    "MRR is rebuilt from actual payments; discounts, refunds and timing can differ from plan-based MRR."
+   ],
+   [
+    "How much history do I need?",
+    "Two months for movement, seven for full six-month cohorts."
+   ]
+  ],
+  "category": "Finance"
+ },
+ {
+  "kind": "tool",
+  "folder": "timesheet_analyzer",
+  "slug": "timesheet-billing-analyzer",
+  "name": "Timesheet Billing Analyzer",
+  "title": "Turn timesheets into invoice-ready totals",
+  "lead": "Load a timesheet export from Toggl, Clockify, Harvest, Jira or a spreadsheet. Hours are totalled by client, project and person, valued at your rates, and entries that would be missed on an invoice are flagged.",
+  "highlights": [
+   "Hours by client and project",
+   "Billable share",
+   "Unbillable entries flagged"
+  ],
+  "features": [
+   [
+    "Any duration format",
+    "6.5, 3:30 and 1h 45m are all read correctly."
+   ],
+   [
+    "Value at your rates",
+    "Per-entry rates, or a default rate when an entry has none."
+   ],
+   [
+    "Billable share",
+    "See how much logged time is billable, per person and client."
+   ],
+   [
+    "Missed billing",
+    "Billable time with no client or no rate is flagged before you invoice."
+   ],
+   [
+    "By project",
+    "Totals per client and project, ready to copy into invoices."
+   ],
+   [
+    "Long days",
+    "Days over 12 hours are flagged as likely double entries."
+   ]
+  ],
+  "steps": [
+   [
+    "Export time",
+    "Export entries from your time tracker or timesheet as CSV or Excel."
+   ],
+   [
+    "Check the columns",
+    "Hours, client, project, person, billable and rate are detected."
+   ],
+   [
+    "Invoice",
+    "Fix the flagged entries, then bill each client from the totals."
+   ]
+  ],
+  "free": [
+   "Run every check and see all results on screen, free",
+   "3 free Pro uses: printable reports and CSV exports",
+   "No signup, no card"
+  ],
+  "pro": [
+   "Unlimited CSV exports and printable reports",
+   "One license for browser, Windows and Android",
+   "Works offline, checks the license every few days"
+  ],
+  "faq": [
+   [
+    "Which time trackers does it work with?",
+    "Any that export CSV or Excel, including Toggl Track, Clockify, Harvest, Jira worklogs and Google Sheets timesheets."
+   ],
+   [
+    "Does it create the invoice?",
+    "It gives invoice-ready totals per client and project. Use Invoice Maker to send the invoice."
+   ],
+   [
+    "Is my data uploaded?",
+    "No. The file is read on your device."
+   ],
+   [
+    "What if entries have no rate?",
+    "Set a default hourly rate; entries without their own rate use it."
+   ],
+   [
+    "Can it handle several currencies?",
+    "Totals assume one currency per file. Split files by currency if you bill in more than one."
+   ]
+  ],
+  "category": "Client work"
+ },
+ {
+  "kind": "tool",
+  "folder": "vendor_auditor",
+  "slug": "vendor-master-auditor",
+  "name": "Vendor Master Auditor",
+  "title": "Clean your vendor list and catch fraud signals",
+  "lead": "Load your vendor master. Duplicate vendors, shared bank accounts and tax IDs, missing details and personal email addresses are flagged. Add an employee list to catch vendors that share an employee's bank account, phone or address.",
+  "highlights": [
+   "Employee–vendor matching",
+   "Shared bank accounts",
+   "Duplicate vendors"
+  ],
+  "features": [
+   [
+    "Duplicate vendors",
+    "Near-identical names are paired, ignoring Ltd, Inc and punctuation."
+   ],
+   [
+    "Shared bank details",
+    "Two vendors paid into one account is the top fraud sign."
+   ],
+   [
+    "Shared tax IDs",
+    "Same tax or VAT number under different names."
+   ],
+   [
+    "Ghost vendors",
+    "Vendors that share an employee's bank, phone or address."
+   ],
+   [
+    "Personal emails",
+    "Gmail, Yahoo and Outlook addresses on business vendors."
+   ],
+   [
+    "Missing details",
+    "Vendors without tax ID or bank account."
+   ]
+  ],
+  "steps": [
+   [
+    "Export vendors",
+    "Export the vendor or supplier master from your ERP."
+   ],
+   [
+    "Add employees (optional)",
+    "Add the employee list to test for conflicts of interest."
+   ],
+   [
+    "Fix and verify",
+    "Merge duplicates and verify bank details before the next payment run."
+   ]
+  ],
+  "free": [
+   "Run every check and see all results on screen, free",
+   "3 free Pro uses: printable reports and CSV exports",
+   "No signup, no card"
+  ],
+  "pro": [
+   "Unlimited CSV exports and printable reports",
+   "One license for browser, Windows and Android",
+   "Works offline, checks the license every few days"
+  ],
+  "faq": [
+   [
+    "Why match vendors with employees?",
+    "A vendor sharing an employee's bank account, phone or address is a classic sign of a fake vendor or a conflict of interest."
+   ],
+   [
+    "Is the employee file required?",
+    "No. Without it every other check still runs."
+   ],
+   [
+    "Is the data uploaded?",
+    "No. Vendor and employee files never leave your device."
+   ],
+   [
+    "Which columns does it need?",
+    "Only the vendor name. Tax ID, bank account, address, phone and email add more checks."
+   ],
+   [
+    "How are similar names matched?",
+    "Names are normalised (case, punctuation, legal suffixes) and compared by edit distance."
+   ]
+  ],
+  "category": "Finance"
+ },
+ {
+  "kind": "software",
+  "folder": "workshop_manager",
+  "slug": "auto-repair-workshop-manager",
+  "name": "Auto Workshop Manager by zastech",
+  "title": "Job cards, parts, labour, invoices and service history for car workshops",
+  "lead": "Job cards with complaint and work done, parts and labour, mechanics and their commission, payments and balances, printed invoices, full service history per vehicle and next-service reminders. For car and motorcycle workshops, service stations and denting and painting shops. Works offline in your browser, on Windows and on Android.",
+  "features": [
+   [
+    "Job cards",
+    "Complaint, work done, mechanic, promised date and status from check-in to hand-over."
+   ],
+   [
+    "Parts and labour",
+    "Add parts as they are fitted; the invoice totals itself."
+   ],
+   [
+    "Invoices",
+    "Print or share an invoice with parts, labour, discount, paid and balance."
+   ],
+   [
+    "Service history",
+    "Every visit of every car, with lifetime spend."
+   ],
+   [
+    "Service reminders",
+    "Next service dates, so you can call customers back."
+   ],
+   [
+    "Mechanic commission",
+    "Labour billed and commission per mechanic for the month."
+   ]
+  ],
+  "faq": [
+   [
+    "Who is it for?",
+    "Car and motorcycle workshops, tuning and service stations, AC, electrical and denting and painting shops."
+   ],
+   [
+    "What is free and what is in Pro?",
+    "The free version has every feature for up to 30 job cards. Pro removes the limit, takes the zastech line off invoices, and adds CSV exports."
+   ],
+   [
+    "Does it keep a parts inventory?",
+    "It records the parts fitted on each job and their value. It does not keep stock levels; use Retail POS alongside it if you run a parts shop."
+   ],
+   [
+    "Can customers pay in parts?",
+    "Yes. Take an advance, then receive the rest at hand-over. Unpaid balances are listed."
+   ],
+   [
+    "What does Pro cost?",
+    "Pro is a one-time payment of $49, with no subscription. One license works in one browser, on one Windows PC and on one Android device."
+   ],
+   [
+    "Does it need the internet?",
+    "No. It runs offline in your browser, on Windows and on Android, and your records stay on your own device. You only need a connection to download it or activate Pro."
+   ],
+   [
+    "Can I move my data or keep a safe copy?",
+    "Yes. Settings has a one-click backup file you can keep on a USB drive or cloud folder and restore on any computer or phone. Lists also import from CSV or Excel."
+   ],
+   [
+    "Which languages does it support?",
+    "17: English, Arabic, Urdu, Hindi, Bengali, Chinese, Spanish, French, Portuguese, Russian, German, Turkish, Indonesian, Japanese, Korean, Swahili and Vietnamese, with right-to-left screens for Arabic and Urdu and any currency symbol. Printed documents are in English."
+   ]
+  ],
+  "category": "Automotive"
+ }
+]

@@ -1,0 +1,1412 @@
+[
+ {
+  "slug": "car-showroom-manager",
+  "kind": "software",
+  "name": "Car Showroom Manager by zastech",
+  "play_title": "Car Showroom Manager",
+  "category": "Business",
+  "en": {
+   "short": "Car stock, deals, profit per car and leads for showrooms and dealers",
+   "intro": "Stock with chassis and engine numbers, purchase and refurbishment costs, deals with token, bank lease or installments, payments, profit per car, salesman commission and a lead book with follow-ups. For used and new car showrooms, dealers and consignment lots. Works offline in your browser, on Windows and on Android.\n\nUsed car showrooms, new car dealers, consignment lots and individual car traders.",
+   "sections": [
+    [
+     "Features",
+     [
+      "Stock with full details: Registration, chassis, engine number, mileage, source and asking price for every car.",
+      "True cost per car: Purchase price plus repairs, paint, parts and transfer costs, so profit is real.",
+      "Deals and payments: Token, cash, bank lease or monthly installments, with receipts and balances.",
+      "Delivery letter: Print the sale invoice and a delivery letter with chassis and engine numbers.",
+      "Lead book: Buyers with budget and wishes, follow-up dates, stages and matching cars in stock.",
+      "Profit reports: Profit per car, sales by salesman, stock aging and leads by source."
+     ]
+    ]
+   ],
+   "features": [
+    "Stock with full details",
+    "True cost per car",
+    "Deals and payments",
+    "Delivery letter",
+    "Lead book",
+    "Profit reports",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "car dealer",
+    "car showroom",
+    "used cars",
+    "vehicle stock",
+    "dealer software",
+    "car sales",
+    "auto dealer"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "construction-cost-manager",
+  "kind": "software",
+  "name": "Construction Cost Manager by zastech",
+  "play_title": "Construction Cost Manager",
+  "category": "Business",
+  "en": {
+   "short": "Budget vs actual, site expenses and subcontractors for contractors",
+   "intro": "Bill of quantities budget, site expenses, materials, subcontractor bills with retention and client payments, with budget vs actual for every project. For building contractors, civil engineers and construction companies. Works offline in your browser, on Windows and on Android.\n\nBuilding contractors, civil and MEP contractors, interior fit-out companies and builders running several sites.",
+   "sections": [
+    [
+     "Features",
+     [
+      "BOQ budget: Enter the bill of quantities with quantity and rate; the budget per category is worked out for you.",
+      "Site expenses: Record materials, labour, equipment, transport and site costs as they happen, from the office or the site.",
+      "Budget vs actual: See spending against budget per category, with a warning when a project nears or passes its budget.",
+      "Subcontractor bills: Bills, retention held, payments made and what is payable now, per subcontractor.",
+      "Client payments: Record interim payment certificates and advances, and see what the client still owes.",
+      "Profit and cash flow: Project profitability, cost by category and monthly cash in and out."
+     ]
+    ]
+   ],
+   "features": [
+    "BOQ budget",
+    "Site expenses",
+    "Budget vs actual",
+    "Subcontractor bills",
+    "Client payments",
+    "Profit and cash flow",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "construction",
+    "contractor",
+    "budget vs actual",
+    "site expenses",
+    "subcontractor",
+    "boq",
+    "project cost"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "data-quality-profiler",
+  "kind": "tool",
+  "name": "Data Quality Profiler – zastech",
+  "play_title": "Data Quality Profiler",
+  "category": "Business",
+  "en": {
+   "short": "Know what is wrong with a dataset before you use it",
+   "intro": "Load any CSV or Excel file. Every column is profiled (type, fill rate, distinct values, range) and checked for blanks, invalid dates and emails, outliers, mixed formats, inconsistent spellings and duplicate rows or keys.",
+   "sections": [
+    [
+     "What it does",
+     [
+      "Column profile: Type, fill rate, distinct values, min and max for every column.",
+      "Invalid values: Impossible dates, broken emails, text in number columns.",
+      "Outliers: Extreme values found with the interquartile range.",
+      "Spelling variants: \"US\", \"us\" and \"U.S.\" spotted as the same value.",
+      "Duplicates: Duplicate rows and duplicate keys.",
+      "Quality score: One score to compare files and track improvement."
+     ]
+    ],
+    [
+     "How it works",
+     [
+      "Load the file: Any CSV or XLSX: exports, migrations, vendor feeds.",
+      "Choose the key: Optionally pick the ID column to check for duplicates.",
+      "Fix before import: Fix the high-severity issues, then import with confidence."
+     ]
+    ],
+    [
+     "Free and Pro",
+     [
+      "Run every check and see all results on screen, free",
+      "3 free Pro uses: printable reports and CSV exports",
+      "No signup, no card",
+      "Unlimited CSV exports and printable reports"
+     ]
+    ]
+   ],
+   "features": [
+    "Column profile",
+    "Invalid values",
+    "Outliers",
+    "Spelling variants",
+    "Duplicates",
+    "Quality score",
+    "Quality score out of 100",
+    "Every column profiled",
+    "Before any import",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "data quality",
+    "csv checker",
+    "data profiling",
+    "excel cleanup",
+    "duplicate rows",
+    "data audit",
+    "outliers"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "distribution-field-sales-manager",
+  "kind": "software",
+  "name": "Distribution Manager by zastech",
+  "play_title": "Distribution Manager",
+  "category": "Business",
+  "en": {
+   "short": "Order booking, routes, load sheets, invoices and collections for distributors",
+   "intro": "Order booking by salesmen, routes and visit days, van load sheets, invoices and delivery challans, shop balances with credit limits, collections, returns and stock. For FMCG distributors, wholesalers and dealers who supply shops. Works offline in your browser, on Windows and on Android.\n\nFMCG, pharma, beverage, tobacco, dairy and food distributors, wholesalers and company dealers who supply retail shops.",
+   "sections": [
+    [
+     "Features",
+     [
+      "Order booking: Salesmen book orders per shop with quantities, free scheme items and discount, on Android or PC.",
+      "Van load sheet: All booked orders added up by product, so the van is loaded correctly in one go.",
+      "Invoices and challans: Print the invoice when the order is delivered, with the shop's balance on it.",
+      "Credit control: Credit limit per shop, balances, days since last payment and a list of shops over their limit.",
+      "Collections and returns: Record payments and returns; balances and stock update automatically.",
+      "Sales reports: Sales by salesman and by product, receivable by route, shop aging and stock value."
+     ]
+    ]
+   ],
+   "features": [
+    "Order booking",
+    "Van load sheet",
+    "Invoices and challans",
+    "Credit control",
+    "Collections and returns",
+    "Sales reports",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "distribution",
+    "order booking",
+    "load sheet",
+    "field sales",
+    "distributor",
+    "route sales",
+    "collections"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "duplicate-payment-finder",
+  "kind": "tool",
+  "name": "Duplicate Payment Finder – zastech",
+  "play_title": "Duplicate Payment Finder",
+  "category": "Business",
+  "en": {
+   "short": "Find bills you paid twice",
+   "intro": "Load your payments or AP ledger. Pairs with the same vendor and amount are matched even when the vendor name, invoice number or date differ slightly, ranked by how likely they are true duplicates.",
+   "sections": [
+    [
+     "What it does",
+     [
+      "Fuzzy vendors: \"Atlas Supplies Ltd\" and \"Atlas Supplies\" are treated as one vendor.",
+      "Invoice variants: INV-2041, INV2041 and INV 2041 count as the same invoice.",
+      "Date window: Same vendor and amount within a window you choose.",
+      "Money at risk: Every pair is valued so you chase the biggest first.",
+      "Likelihood: Same invoice number ranks above same amount only.",
+      "Recovery list: Export the pairs and send them to vendors for credit."
+     ]
+    ],
+    [
+     "How it works",
+     [
+      "Export payments: Export paid bills or the AP ledger from your accounting system.",
+      "Check the columns: Vendor, amount, invoice number and date are detected for you.",
+      "Recover: Confirm each pair, then request refunds or credit notes."
+     ]
+    ],
+    [
+     "Free and Pro",
+     [
+      "Run every check and see all results on screen, free",
+      "3 free Pro uses: printable reports and CSV exports of duplicates",
+      "No signup, no card",
+      "Unlimited CSV exports and printable reports"
+     ]
+    ]
+   ],
+   "features": [
+    "Fuzzy vendors",
+    "Invoice variants",
+    "Date window",
+    "Money at risk",
+    "Likelihood",
+    "Recovery list",
+    "Fuzzy vendor matching",
+    "Invoice number variants",
+    "Amount at risk totalled",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "duplicate payments",
+    "accounts payable",
+    "audit",
+    "invoice check",
+    "paid twice",
+    "ap audit",
+    "vendor bills"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "email-list-cleaner",
+  "kind": "tool",
+  "name": "Email List Cleaner – zastech",
+  "play_title": "Email List Cleaner – zastech",
+  "category": "Business",
+  "en": {
+   "short": "Clean an email list before you send",
+   "intro": "Load a contact list from your CRM, newsletter tool or a spreadsheet. Invalid, disposable and duplicate addresses are removed, common domain typos are fixed and role inboxes are flagged, so fewer emails bounce.",
+   "sections": [
+    [
+     "What it does",
+     [
+      "Syntax check: Malformed addresses that would bounce are removed.",
+      "Typo fixes: gmial.com, hotmail.con and other common slips are corrected.",
+      "Disposable inboxes: Temporary addresses like mailinator are dropped.",
+      "Smart duplicates: Gmail dots, capitals and +tags are treated as one mailbox.",
+      "Role inboxes: info@, sales@ and support@ are flagged or kept, your choice.",
+      "Import-ready: Export the clean list as CSV for Mailchimp, Brevo or your CRM."
+     ]
+    ],
+    [
+     "How it works",
+     [
+      "Export contacts: Export your list from a CRM, newsletter tool or spreadsheet.",
+      "Check the columns: The email and name columns are detected for you.",
+      "Import: Export the clean list and import it back before your next send."
+     ]
+    ],
+    [
+     "Free and Pro",
+     [
+      "Run every check and see all results on screen, free",
+      "3 free Pro uses: printable reports and CSV exports of the clean list",
+      "No signup, no card",
+      "Unlimited CSV exports and printable reports"
+     ]
+    ]
+   ],
+   "features": [
+    "Syntax check",
+    "Typo fixes",
+    "Disposable inboxes",
+    "Smart duplicates",
+    "Role inboxes",
+    "Import-ready",
+    "Typos fixed (gmial.com)",
+    "Disposable inboxes removed",
+    "Gmail duplicates merged",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "email list",
+    "email cleaner",
+    "bounce",
+    "mailing list",
+    "email validation",
+    "newsletter",
+    "csv emails"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "event-banquet-hall-manager",
+  "kind": "software",
+  "name": "Event Hall Manager by zastech",
+  "play_title": "Event Hall Manager by zastech",
+  "category": "Business",
+  "en": {
+   "short": "Hall bookings, advances, menus and profit per event for marriage and banquet...",
+   "intro": "Bookings by hall, date and slot with automatic double-booking checks, per-head menus, hall charges and extras, advances and balances, event costs and profit per event, and printed booking confirmations. For marriage halls, marquees, banquet halls and event venues. Works offline in your browser, on Windows and on Android.\n\nMarriage halls, marquees, banquet halls, farmhouses, hotels with event halls and conference venues.",
+   "sections": [
+    [
+     "Features",
+     [
+      "Booking calendar: Every booking by date, hall and slot: lunch, dinner or full day.",
+      "Double-booking check: A hall cannot be booked twice for the same date and slot.",
+      "Menus and per-head: Menus with per-head rates; totals include hall charges, decor and discounts.",
+      "Advances and balances: Advance, part and final payments, with the balance due before the event.",
+      "Profit per event: Food, staff, decor and other costs against revenue for every event.",
+      "Confirmations: Print or share a booking confirmation with menu, charges and payments."
+     ]
+    ]
+   ],
+   "features": [
+    "Booking calendar",
+    "Double-booking check",
+    "Menus and per-head",
+    "Advances and balances",
+    "Profit per event",
+    "Confirmations",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "banquet hall",
+    "marriage hall",
+    "event booking",
+    "hall booking",
+    "catering",
+    "events",
+    "venue"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "fleet-transport-manager",
+  "kind": "software",
+  "name": "Fleet Manager by zastech",
+  "play_title": "Fleet Manager by zastech",
+  "category": "Business",
+  "en": {
+   "short": "Trips, fuel, maintenance and profit per vehicle for transport companies",
+   "intro": "Trips with freight income, fuel with km per litre, maintenance, tolls and driver expenses, document expiry alerts and profit per vehicle. For goods transporters, logistics companies, bus and van operators and company fleets. Works offline in your browser, on Windows and on Android.\n\nGoods transporters, logistics and courier companies, bus, coaster and van operators, rent-a-car businesses and company fleets.",
+   "sections": [
+    [
+     "Features",
+     [
+      "Trips and freight: Every trip with route, customer, goods, odometer readings, freight and driver advance.",
+      "Fuel and km per litre: Fuel entries with odometer readings show the real km per litre of each vehicle.",
+      "Maintenance log: Services, tyres, batteries and repairs with workshop, odometer and cost.",
+      "Document alerts: Insurance, fitness, token tax, tracker and driving license dates, with warnings 30 days ahead.",
+      "Profit per vehicle: Income minus fuel, maintenance and trip costs for every vehicle, every month.",
+      "Trip sheets: Print a trip sheet or bilty with expenses and trip profit."
+     ]
+    ]
+   ],
+   "features": [
+    "Trips and freight",
+    "Fuel and km per litre",
+    "Maintenance log",
+    "Document alerts",
+    "Profit per vehicle",
+    "Trip sheets",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "fleet",
+    "transport",
+    "trucks",
+    "fuel log",
+    "vehicle maintenance",
+    "trips",
+    "logistics"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "gym-fitness-manager",
+  "kind": "software",
+  "name": "Gym & Fitness Manager by zastech",
+  "play_title": "Gym & Fitness Manager",
+  "category": "Business",
+  "en": {
+   "short": "Members, renewals, check-ins and payment receipts for gyms and fitness clubs",
+   "intro": "Members and plans, renewals that extend the expiry date automatically, daily check-ins, trainers, payment receipts and a list of who is due this week. For gyms, fitness clubs, yoga and martial arts studios and ladies-only gyms. Works offline in your browser, on Windows and on Android.\n\nGyms, fitness clubs, yoga and pilates studios, martial arts academies, swimming clubs and ladies-only gyms.",
+   "sections": [
+    [
+     "Features",
+     [
+      "Members and plans: Monthly, quarterly or yearly plans; every member shows the date their membership ends.",
+      "One-tap renewal: Renew from the member screen: the payment is recorded and the expiry date moves forward.",
+      "Renewals due: See who expires this week and who has already expired, ready to call.",
+      "Check-ins: Record daily attendance and spot members who have stopped coming.",
+      "Trainers: Assign trainers and see how many active members each one has.",
+      "Receipts: Print or share a payment receipt with the plan and period covered."
+     ]
+    ]
+   ],
+   "features": [
+    "Members and plans",
+    "One-tap renewal",
+    "Renewals due",
+    "Check-ins",
+    "Trainers",
+    "Receipts",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "gym",
+    "fitness club",
+    "membership",
+    "renewals",
+    "check-in",
+    "gym software",
+    "trainer"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "hotel-guesthouse-manager",
+  "kind": "software",
+  "name": "Hotel Manager by zastech",
+  "play_title": "Hotel Manager by zastech",
+  "category": "Business",
+  "en": {
+   "short": "Bookings, check-in, folios and occupancy for hotels and guesthouses",
+   "intro": "Rooms, bookings with double-booking protection, check-in and check-out, guest folios with extra charges and payments, arrivals, departures, occupancy and revenue by channel. For small hotels, guesthouses, motels, hostels and serviced apartments. Works offline in your browser, on Windows and on Android.\n\nSmall hotels, guesthouses, motels, hostels, resorts and serviced apartments with up to a few hundred rooms.",
+   "sections": [
+    [
+     "Features",
+     [
+      "No double bookings: A room cannot be booked twice for the same nights; you are told which booking is in the way.",
+      "Front desk view: Arrivals, departures and guests in house on the dashboard, with today's occupancy.",
+      "Guest folio: Room nights, tax, discounts, food, laundry and other extras with payments and balance on one invoice.",
+      "Availability grid: Every room for the next 14 days: free, reserved or occupied.",
+      "Booking channels: Track Walk-in, Booking.com, Airbnb, Expedia and agents, with revenue and average rate per channel.",
+      "Guest records: Guest history, ID or passport, nationality and preferences, plus a printable registration card."
+     ]
+    ]
+   ],
+   "features": [
+    "No double bookings",
+    "Front desk view",
+    "Guest folio",
+    "Availability grid",
+    "Booking channels",
+    "Guest records",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "hotel",
+    "guesthouse",
+    "booking",
+    "front desk",
+    "pms",
+    "room booking",
+    "hostel"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "hr-attendance-manager",
+  "kind": "software",
+  "name": "HR & Attendance Manager by zastech",
+  "play_title": "HR & Attendance Manager",
+  "category": "Business",
+  "en": {
+   "short": "Attendance, leave, overtime, advances and payroll for any business",
+   "intro": "Employee records, daily attendance with late marks, leave requests and balances, overtime, salary advances, a monthly payroll sheet and payslips. For factories, offices, shops, schools and clinics with 5 to 500 staff. Works offline in your browser, on Windows and on Android.\n\nAny business with staff: factories, offices, shops, restaurants, schools, clinics, security and cleaning companies.",
+   "sections": [
+    [
+     "Features",
+     [
+      "Daily attendance in seconds: Mark everyone present with one tap, then change the few who are absent, late or on leave.",
+      "Late marks: Set each shift start and grace minutes; late check-ins are flagged and counted for the month.",
+      "Leave requests: Request, approve or reject leave; approved leave appears on the attendance sheet and comes off the balance.",
+      "Overtime and advances: Record overtime hours and salary advances; both flow into the payroll.",
+      "Payroll sheet: Paid days, salary earned, overtime pay, advances and net pay for every employee, this month and last.",
+      "Payslips: Print a payslip for each employee with attendance and pay details."
+     ]
+    ]
+   ],
+   "features": [
+    "Daily attendance in seconds",
+    "Late marks",
+    "Leave requests",
+    "Overtime and advances",
+    "Payroll sheet",
+    "Payslips",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "attendance",
+    "payroll",
+    "hr software",
+    "leave",
+    "overtime",
+    "salary",
+    "employees"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "installment-manager",
+  "kind": "software",
+  "name": "Installment Manager by zastech",
+  "play_title": "Installment Manager by zastech",
+  "category": "Business",
+  "en": {
+   "short": "Installment sales, collections and recovery for dealers and shops",
+   "intro": "Installment plans, payment schedules, receipts, overdue lists, guarantors and recovery agents in one system. For motorcycle, mobile, electronics, appliance, furniture and car dealers who sell on installments. Works offline in your browser, on Windows and on Android.\n\nShops and dealers who sell on installments: motorcycles, mobiles, electronics, home appliances, furniture, solar systems and cars, and small leasing businesses.",
+   "sections": [
+    [
+     "Features",
+     [
+      "Automatic schedules: Enter price, down payment and number of installments; weekly, monthly or quarterly schedules are made for you.",
+      "Payments applied correctly: Every payment settles the oldest installment first, so balances, overdue amounts and next due dates are always right.",
+      "Overdue follow-up: See who is late and by how many days, with the guarantor to call and a one-tap WhatsApp reminder.",
+      "Recovery agents: Record who collected each payment and see collections per agent for the month.",
+      "Receipts and statements: Print a receipt for every payment and a full account statement with schedule and payments.",
+      "Aging and cash reports: Overdue by age (30/60/90+ days), monthly collections and every account balance, ready to print or export."
+     ]
+    ]
+   ],
+   "features": [
+    "Automatic schedules",
+    "Payments applied correctly",
+    "Overdue follow-up",
+    "Recovery agents",
+    "Receipts and statements",
+    "Aging and cash reports",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "installments",
+    "instalment sales",
+    "recovery",
+    "collections",
+    "dealer",
+    "lease",
+    "due dates"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "inventory-abc-planner",
+  "kind": "tool",
+  "name": "Inventory ABC Planner – zastech",
+  "play_title": "Inventory ABC Planner",
+  "category": "Business",
+  "en": {
+   "short": "Know what to reorder, what to push and what ties up cash",
+   "intro": "Load your sales history (and optionally current stock). Items get an ABC/XYZ class, safety stock and a reorder point from real demand, and are flagged for stock-out risk, reorder or overstock.",
+   "sections": [
+    [
+     "What it does",
+     [
+      "ABC analysis: Items ranked by revenue: A is the top 80%.",
+      "XYZ analysis: How steady each item's demand is.",
+      "Safety stock: From demand variability, lead time and your service level.",
+      "Reorder alerts: Items at or below their reorder point.",
+      "Overstock: Slow C items with months of cover and the cash they hold.",
+      "Purchase list: Export what to order today."
+     ]
+    ],
+    [
+     "How it works",
+     [
+      "Export sales: Sales lines with date, SKU and quantity from your POS or ERP.",
+      "Add stock (optional): On hand, lead time and cost per SKU.",
+      "Order smarter: Reorder what is flagged and discount what is overstocked."
+     ]
+    ],
+    [
+     "Free and Pro",
+     [
+      "Run every check and see all results on screen, free",
+      "3 free Pro uses: printable reports and purchase lists",
+      "No signup, no card",
+      "Unlimited CSV exports and printable reports"
+     ]
+    ]
+   ],
+   "features": [
+    "ABC analysis",
+    "XYZ analysis",
+    "Safety stock",
+    "Reorder alerts",
+    "Overstock",
+    "Purchase list",
+    "ABC/XYZ classes",
+    "Safety stock and reorder points",
+    "Cash tied in overstock",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "abc analysis",
+    "inventory",
+    "reorder point",
+    "stock planning",
+    "safety stock",
+    "slow movers",
+    "sku"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "journal-entry-tester",
+  "kind": "tool",
+  "name": "Journal Entry Tester – zastech",
+  "play_title": "Journal Entry Tester – zastech",
+  "category": "Business",
+  "en": {
+   "short": "Find the journal entries an auditor would question",
+   "intro": "Load a general ledger export and every entry is tested for the red flags auditors look for: round amounts, entries just under approval limits, weekend postings, sensitive wording, duplicates, outliers and Benford's law.",
+   "sections": [
+    [
+     "What it does",
+     [
+      "Benford's law: First-digit test with mean absolute deviation and a conformity verdict.",
+      "Approval limits: Entries just under your approval threshold are flagged.",
+      "Weekend postings: Entries posted on Saturdays and Sundays stand out.",
+      "Sensitive wording: Plug, adjustment, correction, suspense and write-off entries are caught.",
+      "Duplicates: Same account, amount and description posted twice.",
+      "Risk ranking: Entries with several signals come first, so you test the riskiest."
+     ]
+    ],
+    [
+     "How it works",
+     [
+      "Export the ledger: From QuickBooks, Xero, SAP, Tally or Excel, export journal lines as CSV or XLSX.",
+      "Map the columns: Amount, date, account, description and user are picked automatically.",
+      "Review and export: Work through the ranked list and print the report for your working papers."
+     ]
+    ],
+    [
+     "Free and Pro",
+     [
+      "Run every check and see all results on screen, free",
+      "3 free Pro uses: printable reports and CSV exports",
+      "No signup, no card",
+      "Unlimited CSV exports and printable reports"
+     ]
+    ]
+   ],
+   "features": [
+    "Benford's law",
+    "Approval limits",
+    "Weekend postings",
+    "Sensitive wording",
+    "Duplicates",
+    "Risk ranking",
+    "Benford's law test",
+    "8 risk signals per entry",
+    "Printable audit report",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "journal entries",
+    "audit",
+    "benford",
+    "general ledger",
+    "fraud",
+    "auditor",
+    "accounting"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "diagnostic-lab-manager",
+  "kind": "software",
+  "name": "Lab Manager by zastech",
+  "play_title": "Lab Manager by zastech",
+  "category": "Business",
+  "en": {
+   "short": "Orders, results, reports and billing for diagnostic labs",
+   "intro": "Patient registration, test orders, results checked against normal ranges, printed lab reports, billing and doctor referral commissions. For pathology labs, collection centres and hospital labs. Works offline in your browser, on Windows and on Android.\n\nPathology and diagnostic labs, sample collection centres, and small hospital or clinic labs.",
+   "sections": [
+    [
+     "Features",
+     [
+      "Test catalogue: Your tests with departments, sample type, unit, normal range and price, set up once.",
+      "Fast orders: Register a patient, add tests and print the bill in under a minute.",
+      "Results with flags: Enter results for the whole order on one screen; values outside the normal range are marked HIGH or LOW.",
+      "Professional reports: Branded lab reports grouped by department, with your name, address and signature lines.",
+      "Doctor commissions: Referral commission per doctor, worked out from the orders they sent.",
+      "Daily collection: Orders, billing, money received and unpaid bills per day, plus revenue by test."
+     ]
+    ]
+   ],
+   "features": [
+    "Test catalogue",
+    "Fast orders",
+    "Results with flags",
+    "Professional reports",
+    "Doctor commissions",
+    "Daily collection",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "laboratory",
+    "lab reports",
+    "diagnostic lab",
+    "test results",
+    "pathology",
+    "lab billing",
+    "samples"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "manufacturing-production-manager",
+  "kind": "software",
+  "name": "Manufacturing Manager by zastech",
+  "play_title": "Manufacturing Manager",
+  "category": "Business",
+  "en": {
+   "short": "BOM, production orders and true unit cost for small factories",
+   "intro": "Bills of materials, production orders, raw material stock, wastage, batch numbers, purchases, dispatches and the true cost of every unit. For food, bakery, garments, furniture, chemicals, plastics and packaging units. Works offline in your browser, on Windows and on Android.\n\nSmall and medium factories: food and bakery, garments, furniture, chemicals and cleaning products, cosmetics, plastics and packaging.",
+   "sections": [
+    [
+     "Features",
+     [
+      "Bills of materials: The recipe for each product: materials per unit and wastage, with a live cost sheet.",
+      "Production orders: Plan, start and complete production; materials are deducted and finished stock added automatically.",
+      "Material shortages: Before you start, see which materials are short for every open order and what it costs to buy them.",
+      "Batch numbers: Every completed order and dispatch carries a batch or lot number for traceability.",
+      "True unit cost: Material, wastage, labour and overhead per unit, with margin against your selling price.",
+      "Stock and valuation: Raw material and finished goods stock at average cost, reorder alerts and a production log."
+     ]
+    ]
+   ],
+   "features": [
+    "Bills of materials",
+    "Production orders",
+    "Material shortages",
+    "Batch numbers",
+    "True unit cost",
+    "Stock and valuation",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "manufacturing",
+    "bom",
+    "production",
+    "unit cost",
+    "factory",
+    "raw materials",
+    "work orders"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "payroll-change-checker",
+  "kind": "tool",
+  "name": "Payroll Change Checker – zastech",
+  "play_title": "Payroll Change Checker",
+  "category": "Business",
+  "en": {
+   "short": "Check this payroll against the last one before you pay",
+   "intro": "Load last period's and this period's payroll. New and departed employees, unusual pay changes, changed bank accounts and bank accounts shared by two employees are listed for review before the money goes out.",
+   "sections": [
+    [
+     "What it does",
+     [
+      "New starters: Everyone added since last period.",
+      "Leavers: Everyone no longer on payroll.",
+      "Pay changes: Gross pay changes over your threshold, up or down.",
+      "Bank changes: Changed bank accounts, the most common payroll fraud.",
+      "Shared accounts: Two employees paid into one account.",
+      "Approval pack: Print the change report for sign-off."
+     ]
+    ],
+    [
+     "How it works",
+     [
+      "Export two payrolls: Export last period's and this period's payroll register.",
+      "Pick the columns: Employee ID, gross pay and bank account are found for you.",
+      "Approve with confidence: Review each change, print the report and sign off."
+     ]
+    ],
+    [
+     "Free and Pro",
+     [
+      "Run every check and see all results on screen, free",
+      "3 free Pro uses: printable change reports and CSV exports",
+      "No signup, no card",
+      "Unlimited CSV exports and printable reports"
+     ]
+    ]
+   ],
+   "features": [
+    "New starters",
+    "Leavers",
+    "Pay changes",
+    "Bank changes",
+    "Shared accounts",
+    "Approval pack",
+    "Ghost employee check",
+    "Bank account changes",
+    "Pay change threshold",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "payroll",
+    "payroll audit",
+    "pay run",
+    "salary check",
+    "hr",
+    "payroll review",
+    "variance"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "pii-scanner",
+  "kind": "tool",
+  "name": "PII Scanner – zastech",
+  "play_title": "PII Scanner – zastech",
+  "category": "Business",
+  "en": {
+   "short": "Find personal data hiding in your spreadsheets",
+   "intro": "Load any CSV or Excel file before you share, upload or archive it. Card numbers, IBANs, national IDs, social security numbers, emails, phone numbers, dates of birth and IP addresses are found in every column, including free-text notes.",
+   "sections": [
+    [
+     "What it does",
+     [
+      "Card numbers: Luhn-checked, so random digit runs are not reported.",
+      "IBANs: Validated with the IBAN checksum.",
+      "National IDs: SSN, CNIC, passport and date-of-birth patterns.",
+      "Contact details: Emails and phone numbers in any column.",
+      "Hidden spots: Finds data typed into notes and comments.",
+      "Masked results: Matches are shown masked, so the report is safe to share."
+     ]
+    ],
+    [
+     "How it works",
+     [
+      "Load the file: The export you are about to share or upload.",
+      "Scan: Every cell is checked against verified patterns.",
+      "Clean it: Remove or mask the flagged columns, then share."
+     ]
+    ],
+    [
+     "Free and Pro",
+     [
+      "Run every check and see all results on screen, free",
+      "3 free Pro uses: printable reports and CSV exports",
+      "No signup, no card",
+      "Unlimited CSV exports and printable reports"
+     ]
+    ]
+   ],
+   "features": [
+    "Card numbers",
+    "IBANs",
+    "National IDs",
+    "Contact details",
+    "Hidden spots",
+    "Masked results",
+    "Checksum-verified cards and IBANs",
+    "Scans free-text notes",
+    "Values masked",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "pii",
+    "personal data",
+    "gdpr",
+    "data privacy",
+    "sensitive data",
+    "compliance",
+    "spreadsheet scan"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "real-estate-developer-manager",
+  "kind": "software",
+  "name": "Real Estate Developer Manager by zastech",
+  "play_title": "Real Estate Developer Manager",
+  "category": "Business",
+  "en": {
+   "short": "Plot, flat and shop sales on installments for developers",
+   "intro": "Project inventory, bookings with payment plans, receipts, ownership transfers, allotment letters and dealer commissions. For housing societies, builders and developers selling plots, flats, shops and files on installments. Works offline in your browser, on Windows and on Android.\n\nHousing societies, builders and real estate developers who sell plots, flats, shops or files on installments, and their sales and recovery offices.",
+   "sections": [
+    [
+     "Features",
+     [
+      "Inventory per project: Plots, flats, shops and offices with size, block and price; available, booked and sold at a glance.",
+      "Bookings and payment plans: Down payment plus monthly, quarterly or half-yearly installments, with the full schedule made for you.",
+      "Receipts and statements: Receipt vouchers for every payment and a statement of account per booking.",
+      "Transfers: Transfer a booking to a new owner with the date and fee, and keep the full transfer history.",
+      "Allotment letters: Print allotment letters with the allottee, unit details, price and terms.",
+      "Recovery and dealers: Overdue by age, monthly receipts and commission per dealer."
+     ]
+    ]
+   ],
+   "features": [
+    "Inventory per project",
+    "Bookings and payment plans",
+    "Receipts and statements",
+    "Transfers",
+    "Allotment letters",
+    "Recovery and dealers",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "real estate",
+    "property developer",
+    "plot sales",
+    "installments",
+    "flats",
+    "housing scheme",
+    "bookings"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "recurring-charges-finder",
+  "kind": "tool",
+  "name": "Recurring Charges Finder – zastech",
+  "play_title": "Recurring Charges Finder",
+  "category": "Business",
+  "en": {
+   "short": "Every subscription you pay for, and what it costs a year",
+   "intro": "Load a card or bank statement export. Subscriptions and regular bills are found automatically, with their yearly cost, next expected date, price increases and double charges.",
+   "sections": [
+    [
+     "What it does",
+     [
+      "Auto-detected: Weekly, monthly, quarterly and yearly charges found from dates.",
+      "Yearly cost: What each subscription really costs per year.",
+      "Price rises: Charges that crept up since the first payment.",
+      "Double charges: The same charge twice within three days.",
+      "Next charge: When each one is expected next.",
+      "Clean names: Card numbers and codes stripped so services group together."
+     ]
+    ],
+    [
+     "How it works",
+     [
+      "Export transactions: Download a card or bank statement as CSV or Excel.",
+      "Check the columns: Date, description and amount are detected.",
+      "Cancel and dispute: Cancel what you do not use and dispute double charges."
+     ]
+    ],
+    [
+     "Free and Pro",
+     [
+      "Run every check and see all results on screen, free",
+      "3 free Pro uses: printable reports and CSV exports",
+      "No signup, no card",
+      "Unlimited CSV exports and printable reports"
+     ]
+    ]
+   ],
+   "features": [
+    "Auto-detected",
+    "Yearly cost",
+    "Price rises",
+    "Double charges",
+    "Next charge",
+    "Clean names",
+    "Price increases spotted",
+    "Double charges caught",
+    "Yearly cost per service",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "subscriptions",
+    "recurring charges",
+    "bank statement",
+    "budget",
+    "expenses",
+    "cancel",
+    "spending"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "rental-property-manager",
+  "kind": "software",
+  "name": "Rental Property Manager by zastech",
+  "play_title": "Rental Property Manager",
+  "category": "Business",
+  "en": {
+   "short": "Tenants, monthly rent, arrears and rent receipts for landlords and agents",
+   "intro": "Properties and units, tenants and leases, monthly rent with arrears worked out for you, rent receipts and statements, security deposits, lease end alerts, expenses and net income per property. For landlords, property managers and rental agents. Works offline in your browser, on Windows and on Android.\n\nIndividual landlords, families with several rented properties, property managers and rental agents.",
+   "sections": [
+    [
+     "Features",
+     [
+      "Units and tenants: Flats, houses, shops and offices with the tenant, rent and lease dates of each.",
+      "Arrears worked out: Rent due from the lease start is compared with rent received, so every balance is exact.",
+      "Rent receipts: Print or share a receipt for every payment, with the balance after it.",
+      "Rent statements: A full payment history for any tenant, ready to send.",
+      "Lease alerts: Leases ending in the next 30 days, so you renew or re-let in time.",
+      "Income per property: Rent received minus repairs, taxes and fees for each building."
+     ]
+    ]
+   ],
+   "features": [
+    "Units and tenants",
+    "Arrears worked out",
+    "Rent receipts",
+    "Rent statements",
+    "Lease alerts",
+    "Income per property",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "rent",
+    "landlord",
+    "tenants",
+    "rent receipts",
+    "arrears",
+    "property manager",
+    "lease"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "customer-rfm-segmenter",
+  "kind": "tool",
+  "name": "Customer RFM Segmenter – zastech",
+  "play_title": "Customer RFM Segmenter",
+  "category": "Business",
+  "en": {
+   "short": "Know which customers to reward, win back or let go",
+   "intro": "Load an orders export from Shopify, WooCommerce, your POS or CRM. Every customer is scored on recency, frequency and spend, placed in a segment (Champions, At risk, Hibernating…) and given a suggested action.",
+   "sections": [
+    [
+     "What it does",
+     [
+      "RFM scores: Recency, frequency and monetary scores from 1 to 5.",
+      "Segments: Champions, Loyal, At risk, Can't lose them and more.",
+      "Actions: A suggested campaign for every segment.",
+      "Revenue share: How much each segment is worth.",
+      "Repeat rate: Share of customers who came back.",
+      "Ready to send: Export a segment and import it into your email tool."
+     ]
+    ],
+    [
+     "How it works",
+     [
+      "Export orders: From Shopify, WooCommerce, Square, your POS or CRM.",
+      "Check the columns: Customer, order date and total are detected.",
+      "Run campaigns: Export each segment into your email or ads tool."
+     ]
+    ],
+    [
+     "Free and Pro",
+     [
+      "Run every check and see all results on screen, free",
+      "3 free Pro uses: printable reports and segment CSVs",
+      "No signup, no card",
+      "Unlimited CSV exports and printable reports"
+     ]
+    ]
+   ],
+   "features": [
+    "RFM scores",
+    "Segments",
+    "Actions",
+    "Revenue share",
+    "Repeat rate",
+    "Ready to send",
+    "8 segments with actions",
+    "Export lists for email",
+    "Repeat rate and top-20%",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "rfm",
+    "customer segments",
+    "churn",
+    "loyalty",
+    "marketing",
+    "customer value",
+    "retention"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "saas-metrics",
+  "kind": "tool",
+  "name": "SaaS Metrics – zastech",
+  "play_title": "SaaS Metrics – zastech",
+  "category": "Business",
+  "en": {
+   "short": "MRR, churn and cohorts from your payments export",
+   "intro": "Load a payments export from Stripe, Paddle, PayPal or your billing system. MRR and ARR, new, expansion, contraction and churned revenue, ARPA and cohort retention are calculated without connecting any account.",
+   "sections": [
+    [
+     "What it does",
+     [
+      "MRR and ARR: Monthly recurring revenue by month, yearly plans spread over 12 months.",
+      "MRR movement: New, expansion, contraction and churned MRR each month.",
+      "Revenue churn: Average monthly revenue lost to cancellations and downgrades.",
+      "Cohorts: Share of each signup month still paying after 1 to 6 months.",
+      "ARPA: Average revenue per active account.",
+      "Who left: Customers who stopped paying last month."
+     ]
+    ],
+    [
+     "How it works",
+     [
+      "Export payments: From Stripe, Paddle, PayPal, Chargebee or your billing tool.",
+      "Map the columns: Customer, date, amount and interval are detected.",
+      "Share the numbers: Print the report for investors or your board."
+     ]
+    ],
+    [
+     "Free and Pro",
+     [
+      "Run every check and see all results on screen, free",
+      "3 free Pro uses: printable reports and CSV exports",
+      "No signup, no card",
+      "Unlimited CSV exports and printable reports"
+     ]
+    ]
+   ],
+   "features": [
+    "MRR and ARR",
+    "MRR movement",
+    "Revenue churn",
+    "Cohorts",
+    "ARPA",
+    "Who left",
+    "No account connection",
+    "Yearly plans spread correctly",
+    "Cohort retention",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "saas metrics",
+    "mrr",
+    "churn",
+    "cohorts",
+    "stripe",
+    "arr",
+    "startup"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "timesheet-billing-analyzer",
+  "kind": "tool",
+  "name": "Timesheet Billing Analyzer – zastech",
+  "play_title": "Timesheet Billing Analyzer",
+  "category": "Business",
+  "en": {
+   "short": "Turn timesheets into invoice-ready totals",
+   "intro": "Load a timesheet export from Toggl, Clockify, Harvest, Jira or a spreadsheet. Hours are totalled by client, project and person, valued at your rates, and entries that would be missed on an invoice are flagged.",
+   "sections": [
+    [
+     "What it does",
+     [
+      "Any duration format: 6.5, 3:30 and 1h 45m are all read correctly.",
+      "Value at your rates: Per-entry rates, or a default rate when an entry has none.",
+      "Billable share: See how much logged time is billable, per person and client.",
+      "Missed billing: Billable time with no client or no rate is flagged before you invoice.",
+      "By project: Totals per client and project, ready to copy into invoices.",
+      "Long days: Days over 12 hours are flagged as likely double entries."
+     ]
+    ],
+    [
+     "How it works",
+     [
+      "Export time: Export entries from your time tracker or timesheet as CSV or Excel.",
+      "Check the columns: Hours, client, project, person, billable and rate are detected.",
+      "Invoice: Fix the flagged entries, then bill each client from the totals."
+     ]
+    ],
+    [
+     "Free and Pro",
+     [
+      "Run every check and see all results on screen, free",
+      "3 free Pro uses: printable reports and CSV exports",
+      "No signup, no card",
+      "Unlimited CSV exports and printable reports"
+     ]
+    ]
+   ],
+   "features": [
+    "Any duration format",
+    "Value at your rates",
+    "Billable share",
+    "Missed billing",
+    "By project",
+    "Long days",
+    "Hours by client and project",
+    "Billable share",
+    "Unbillable entries flagged",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "timesheet",
+    "billable hours",
+    "invoice",
+    "time tracking",
+    "utilization",
+    "agency",
+    "consultant"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "vendor-master-auditor",
+  "kind": "tool",
+  "name": "Vendor Master Auditor – zastech",
+  "play_title": "Vendor Master Auditor",
+  "category": "Business",
+  "en": {
+   "short": "Clean your vendor list and catch fraud signals",
+   "intro": "Load your vendor master. Duplicate vendors, shared bank accounts and tax IDs, missing details and personal email addresses are flagged. Add an employee list to catch vendors that share an employee's bank account, phone or address.",
+   "sections": [
+    [
+     "What it does",
+     [
+      "Duplicate vendors: Near-identical names are paired, ignoring Ltd, Inc and punctuation.",
+      "Shared bank details: Two vendors paid into one account is the top fraud sign.",
+      "Shared tax IDs: Same tax or VAT number under different names.",
+      "Ghost vendors: Vendors that share an employee's bank, phone or address.",
+      "Personal emails: Gmail, Yahoo and Outlook addresses on business vendors.",
+      "Missing details: Vendors without tax ID or bank account."
+     ]
+    ],
+    [
+     "How it works",
+     [
+      "Export vendors: Export the vendor or supplier master from your ERP.",
+      "Add employees (optional): Add the employee list to test for conflicts of interest.",
+      "Fix and verify: Merge duplicates and verify bank details before the next payment run."
+     ]
+    ],
+    [
+     "Free and Pro",
+     [
+      "Run every check and see all results on screen, free",
+      "3 free Pro uses: printable reports and CSV exports",
+      "No signup, no card",
+      "Unlimited CSV exports and printable reports"
+     ]
+    ]
+   ],
+   "features": [
+    "Duplicate vendors",
+    "Shared bank details",
+    "Shared tax IDs",
+    "Ghost vendors",
+    "Personal emails",
+    "Missing details",
+    "Employee–vendor matching",
+    "Shared bank accounts",
+    "Duplicate vendors",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "vendor master",
+    "vendor audit",
+    "fraud",
+    "duplicate vendors",
+    "accounts payable",
+    "supplier list",
+    "ap"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ },
+ {
+  "slug": "auto-repair-workshop-manager",
+  "kind": "software",
+  "name": "Auto Workshop Manager by zastech",
+  "play_title": "Auto Workshop Manager",
+  "category": "Business",
+  "en": {
+   "short": "Job cards, parts, labour, invoices and service history for car workshops",
+   "intro": "Job cards with complaint and work done, parts and labour, mechanics and their commission, payments and balances, printed invoices, full service history per vehicle and next-service reminders. For car and motorcycle workshops, service stations and denting and painting shops. Works offline in your browser, on Windows and on Android.\n\nCar and motorcycle workshops, tuning and service stations, AC, electrical and denting and painting shops.",
+   "sections": [
+    [
+     "Features",
+     [
+      "Job cards: Complaint, work done, mechanic, promised date and status from check-in to hand-over.",
+      "Parts and labour: Add parts as they are fitted; the invoice totals itself.",
+      "Invoices: Print or share an invoice with parts, labour, discount, paid and balance.",
+      "Service history: Every visit of every car, with lifetime spend.",
+      "Service reminders: Next service dates, so you can call customers back.",
+      "Mechanic commission: Labour billed and commission per mechanic for the month."
+     ]
+    ]
+   ],
+   "features": [
+    "Job cards",
+    "Parts and labour",
+    "Invoices",
+    "Service history",
+    "Service reminders",
+    "Mechanic commission",
+    "Works offline; your data stays on your device",
+    "17 languages, including Arabic and Urdu",
+    "One license for browser, Windows and Android"
+   ],
+   "terms": [
+    "car workshop",
+    "job card",
+    "auto repair",
+    "garage",
+    "service history",
+    "mechanic",
+    "spare parts"
+   ],
+   "whats_new": "First release, in 17 languages."
+  }
+ }
+]
