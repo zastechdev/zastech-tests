@@ -18,10 +18,14 @@ jobs:
         working-directory: store-listings/translate
     steps:
       - uses: actions/checkout@v4
-        with: { persist-credentials: false }
+        with:
+          persist-credentials: false
       - run: pip install -q ctranslate2 tokenizers huggingface_hub
       - name: Model
         run: python3 -c "from huggingface_hub import snapshot_download; snapshot_download('OpenNMT/nllb-200-distilled-1.3B-ct2-int8', local_dir='/tmp/nllb')"
       - run: python3 more.py --model /tmp/nllb --lang ${{ matrix.lang }}
       - uses: actions/upload-artifact@v4
-        with: { name: "i18n-${{ matrix.lang }}", path: store-listings/translate/i18n/${{ matrix.lang }}.json, retention-days: 3 }
+        with:
+          name: i18n-${{ matrix.lang }}
+          path: store-listings/translate/i18n/${{ matrix.lang }}.json
+          retention-days: 3
